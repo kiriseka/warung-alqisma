@@ -52,13 +52,12 @@
             <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm space-y-3">
                 <div class="flex items-start justify-between gap-2">
                     <div>
-                        <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 uppercase">
+                        <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-slate-100 text-slate-600 uppercase tracking-wider">
                             {{ $sp->product->category->name }}
                         </span>
-                        <h3 class="font-bold text-slate-900 text-sm mt-1">{{ $sp->product->name }}</h3>
-                        <div class="text-xs text-slate-400 font-mono">{{ $sp->product->sku }}</div>
+                        <h3 class="font-extrabold text-slate-900 text-sm mt-1 leading-snug">{{ $sp->product->name }}</h3>
                     </div>
-                    <span class="px-2.5 py-1 rounded-full text-xs font-black {{ $sp->stock <= $sp->min_stock ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700' }}">
+                    <span class="px-2.5 py-1 rounded-full text-xs font-black shrink-0 {{ $sp->stock <= $sp->min_stock ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700' }}">
                         {{ $sp->stock }} {{ $sp->product->unit }}
                     </span>
                 </div>
@@ -75,11 +74,11 @@
                 </div>
 
                 <button wire:click="openRestockModal({{ $sp->id }})"
-                        class="w-full py-2 px-3 rounded-xl bg-brand-green-dark text-slate-900 font-bold text-xs shadow-sm hover:bg-brand-green transition flex items-center justify-center gap-1">
+                        class="w-full py-2 px-3 rounded-xl bg-brand-green-dark text-white font-extrabold text-xs shadow-sm hover:bg-brand-green transition flex items-center justify-center gap-1">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
                     </svg>
-                    <span>Tambah Restock Stok</span>
+                    <span>Tambah Stok</span>
                 </button>
             </div>
         @empty
@@ -94,7 +93,7 @@
         <table class="w-full text-left text-sm">
             <thead class="bg-slate-50 text-slate-600 font-bold text-xs uppercase border-b border-slate-200">
                 <tr>
-                    <th class="px-4 py-3.5">SKU / Produk</th>
+                    <th class="px-4 py-3.5">Nama Produk</th>
                     <th class="px-4 py-3.5">Kategori</th>
                     <th class="px-4 py-3.5 text-right">Harga Beli</th>
                     <th class="px-4 py-3.5 text-right">Harga Jual</th>
@@ -106,8 +105,7 @@
                 @forelse($storeProducts as $sp)
                     <tr class="hover:bg-slate-50/80 transition">
                         <td class="px-4 py-3">
-                            <div class="font-bold text-slate-900">{{ $sp->product->name }}</div>
-                            <div class="text-xs text-slate-400 font-mono">{{ $sp->product->sku }}</div>
+                            <div class="font-extrabold text-slate-900">{{ $sp->product->name }}</div>
                         </td>
                         <td class="px-4 py-3 font-medium text-slate-600">
                             {{ $sp->product->category->name }}
@@ -125,8 +123,11 @@
                         </td>
                         <td class="px-4 py-3 text-center">
                             <button wire:click="openRestockModal({{ $sp->id }})"
-                                    class="py-1.5 px-3 rounded-lg bg-brand-green-dark hover:bg-brand-green text-slate-900 font-bold text-xs transition">
-                                Restock
+                                    class="py-1.5 px-3 rounded-lg bg-brand-green-dark hover:bg-brand-green text-white font-extrabold text-xs transition inline-flex items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                                </svg>
+                                <span>Tambah Stok</span>
                             </button>
                         </td>
                     </tr>
@@ -145,7 +146,7 @@
     @if($showRestockModal)
         <div class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
             <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-xl space-y-4">
-                <h3 class="text-lg font-black text-slate-900">Restock Stok Cabang</h3>
+                <h3 class="text-lg font-black text-slate-900">Tambah Stok Cabang</h3>
 
                 <div>
                     <label for="restockQty" class="block text-xs font-bold text-slate-700 mb-1">Jumlah Tambahan Stok</label>
@@ -154,7 +155,7 @@
                 </div>
 
                 <div>
-                    <label for="restockCatatan" class="block text-xs font-bold text-slate-700 mb-1">Catatan Restock</label>
+                    <label for="restockCatatan" class="block text-xs font-bold text-slate-700 mb-1">Catatan Tambah Stok</label>
                     <input id="restockCatatan" wire:model="restockNote" type="text"
                            class="w-full px-3 py-2 rounded-xl border border-slate-300 font-medium text-slate-900 focus:ring-2 focus:ring-brand-purple text-sm" />
                 </div>
@@ -165,8 +166,8 @@
                         Batal
                     </button>
                     <button wire:click="processRestock"
-                            class="flex-1 py-2.5 rounded-xl bg-brand-green-dark text-slate-900 font-black text-xs hover:bg-brand-green shadow-md">
-                        Simpan Restock
+                            class="flex-1 py-2.5 rounded-xl bg-brand-green-dark text-white font-black text-xs hover:bg-brand-green shadow-md">
+                        Simpan Tambah Stok
                     </button>
                 </div>
             </div>

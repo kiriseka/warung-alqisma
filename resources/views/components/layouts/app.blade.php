@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="h-full bg-slate-100">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="bg-slate-100 min-h-screen">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $title ?? 'Al-Qisma POS' }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="h-full text-slate-800 antialiased font-sans flex flex-col md:flex-row bg-slate-100 min-h-screen">
+<body class="text-slate-800 antialiased font-sans flex flex-col md:flex-row bg-slate-100 min-h-screen">
     @auth
         <!-- Desktop Left Sidebar (Visible md and above) -->
         <aside class="hidden md:flex flex-col w-64 bg-white border-r border-slate-200 min-h-screen fixed inset-y-0 left-0 z-30 shadow-sm">
@@ -173,12 +173,12 @@
         </header>
 
         <!-- Main Content Area -->
-        <main class="flex-1 md:ml-64 pb-20 md:pb-6 p-4 md:p-8 min-h-screen">
+        <main class="flex-1 md:ml-64 pb-52 md:pb-12 p-3.5 md:p-8 min-h-screen">
             {{ $slot }}
         </main>
 
         <!-- Mobile Bottom Navigation Bar (Visible only on mobile screens) -->
-        <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 px-2 py-2 flex items-center justify-around shadow-lg">
+        <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-2 py-2 flex items-center justify-around shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
             <!-- POS Nav -->
             <a href="{{ route('pos') }}" wire:navigate
                class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-xs font-semibold transition {{ request()->routeIs('pos') ? 'text-brand-purple-dark' : 'text-slate-600' }}">

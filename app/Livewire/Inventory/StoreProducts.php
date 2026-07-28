@@ -65,7 +65,7 @@ class StoreProducts extends Component
     {
         $this->restockStoreProductId = $storeProductId;
         $this->restockQuantity = 10;
-        $this->restockNote = 'Restock Pasokan Supplier';
+        $this->restockNote = 'Tambah Stok Pasokan Supplier';
         $this->showRestockModal = true;
     }
 
@@ -116,12 +116,12 @@ class StoreProducts extends Component
                 'user_id' => Auth::id(),
                 'type' => 'in',
                 'quantity' => $this->restockQuantity,
-                'note' => $this->restockNote ?: 'Restock Tambah Stok',
+                'note' => $this->restockNote ?: 'Penambahan Stok',
             ]);
         });
 
         $this->showRestockModal = false;
-        session()->flash('success', 'Restock pasokan berhasil ditambahkan.');
+        session()->flash('success', 'Tambah stok pasokan berhasil disimpan.');
     }
 
     public function render()
@@ -143,7 +143,7 @@ class StoreProducts extends Component
             $search = $this->search;
             $query->whereHas('product', function ($q) use ($search) {
                 $q->where('name', 'like', '%'.$search.'%')
-                  ->orWhere('sku', 'like', '%'.$search.'%');
+                    ->orWhere('sku', 'like', '%'.$search.'%');
             });
         }
 
