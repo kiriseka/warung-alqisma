@@ -52,6 +52,7 @@
             <thead class="bg-slate-50 text-slate-600 font-bold text-xs uppercase border-b border-slate-200">
                 <tr>
                     <th class="px-4 py-3.5">Pengguna</th>
+                    <th class="px-4 py-3.5">Username</th>
                     <th class="px-4 py-3.5">Email</th>
                     <th class="px-4 py-3.5">Role</th>
                     <th class="px-4 py-3.5">Penugasan Cabang</th>
@@ -62,6 +63,7 @@
                 @foreach($users as $u)
                     <tr class="hover:bg-slate-50/80 transition">
                         <td class="px-4 py-3 font-extrabold text-slate-900">{{ $u->name }}</td>
+                        <td class="px-4 py-3 font-mono font-bold text-slate-700">{{ $u->username ?? '-' }}</td>
                         <td class="px-4 py-3 font-mono text-slate-600">{{ $u->email }}</td>
                         <td class="px-4 py-3">
                             <span class="px-2.5 py-1 rounded-full text-xs font-bold capitalize bg-brand-purple-light text-brand-purple-dark">
@@ -93,8 +95,15 @@
                     </div>
 
                     <div>
+                        <label for="userUsernameInput" class="block text-xs font-bold text-slate-700 mb-1">Username Login</label>
+                        <input id="userUsernameInput" wire:model="username" type="text" placeholder="misal: kasir1" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold text-slate-900 text-sm focus:ring-2 focus:ring-brand-purple" />
+                        @error('username') <p class="text-xs text-rose-600 mt-1 font-bold">{{ $message }}</p> @enderror
+                    </div>
+
+                    <div>
                         <label for="userEmailInput" class="block text-xs font-bold text-slate-700 mb-1">Email Login</label>
                         <input id="userEmailInput" wire:model="email" type="email" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-medium text-slate-900 text-sm focus:ring-2 focus:ring-brand-purple" />
+                        @error('email') <p class="text-xs text-rose-600 mt-1 font-bold">{{ $message }}</p> @enderror
                     </div>
 
                     <div>

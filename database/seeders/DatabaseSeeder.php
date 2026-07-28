@@ -42,6 +42,7 @@ class DatabaseSeeder extends Seeder
         // Seed default users
         User::create([
             'name' => 'Super Admin',
+            'username' => 'superadmin',
             'email' => 'superadmin@alqisma.com',
             'password' => Hash::make('password'),
             'role' => 'super_admin',
@@ -50,6 +51,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'name' => 'Supervisor Store',
+            'username' => 'supervisor',
             'email' => 'supervisor@alqisma.com',
             'password' => Hash::make('password'),
             'role' => 'supervisor',
@@ -58,6 +60,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'name' => 'Kasir Al-Qisma 1',
+            'username' => 'kasir1',
             'email' => 'kasir1@alqisma.com',
             'password' => Hash::make('password'),
             'role' => 'kasir',
@@ -66,6 +69,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'name' => 'Kasir Al-Qisma 2',
+            'username' => 'kasir2',
             'email' => 'kasir2@alqisma.com',
             'password' => Hash::make('password'),
             'role' => 'kasir',
@@ -74,6 +78,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'name' => 'Kasir Al-Qisma 3',
+            'username' => 'kasir3',
             'email' => 'kasir3@alqisma.com',
             'password' => Hash::make('password'),
             'role' => 'kasir',

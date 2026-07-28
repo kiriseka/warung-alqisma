@@ -16,15 +16,28 @@ use Livewire\Livewire;
 
 uses(RefreshDatabase::class);
 
-test('user can view login page and authenticate successfully', function () {
+test('user can view login page and authenticate successfully using username or email', function () {
     $store = Store::factory()->create(['name' => 'Al-Qisma 1']);
     $kasir = User::factory()->kasir($store)->create([
+        'username' => 'kasir1',
         'email' => 'kasir@alqisma.com',
         'password' => bcrypt('password'),
     ]);
 
+    // Test Login via Username
     Livewire::test(Login::class)
-        ->set('email', 'kasir@alqisma.com')
+        ->set('loginId', 'kasir1')
+        ->set('password', 'password')
+        ->call('login')
+        ->assertRedirect(route('pos'));
+
+    $this->assertAuthenticatedAs($kasir);
+
+    Auth::logout();
+
+    // Test Login via Email
+    Livewire::test(Login::class)
+        ->set('loginId', 'kasir@alqisma.com')
         ->set('password', 'password')
         ->call('login')
         ->assertRedirect(route('pos'));

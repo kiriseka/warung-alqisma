@@ -20,12 +20,15 @@
                 @endif
 
                 <div>
-                    <label for="email" class="block text-sm font-semibold text-slate-700">Alamat Email</label>
+                    <label for="loginId" class="block text-sm font-semibold text-slate-700">Email atau Username</label>
                     <div class="mt-2 relative">
-                        <input wire:model="email" id="email" type="email" autocomplete="email" required
+                        <input wire:model="loginId" id="loginId" type="text" autocomplete="username" required
                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-purple focus:border-brand-purple transition duration-200 text-slate-800 text-sm placeholder-slate-400"
-                               placeholder="nama@alqisma.com" />
+                               placeholder="username / nama@alqisma.com" />
                     </div>
+                    @error('loginId')
+                        <p class="mt-2 text-xs text-rose-600 font-medium">{{ $message }}</p>
+                    @enderror
                     @error('email')
                         <p class="mt-2 text-xs text-rose-600 font-medium">{{ $message }}</p>
                     @enderror
@@ -65,9 +68,11 @@
 
             <div class="mt-8 border-t border-slate-100 pt-6">
                 <p class="text-xs text-center text-slate-600 leading-relaxed">
-                    Demo Accounts:<br>
-                    <span class="font-mono text-slate-700">superadmin@alqisma.com</span> | <span class="font-mono text-slate-700">supervisor@alqisma.com</span> | <span class="font-mono text-slate-700">kasir1@alqisma.com</span><br>
-                    Password: <span class="font-mono text-slate-700">password</span>
+                    Demo Username / Email:<br>
+                    <span class="font-mono text-slate-700 font-bold">superadmin</span> (<span class="font-mono text-slate-500 text-[11px]">superadmin@alqisma.com</span>)<br>
+                    <span class="font-mono text-slate-700 font-bold">supervisor</span> (<span class="font-mono text-slate-500 text-[11px]">supervisor@alqisma.com</span>)<br>
+                    <span class="font-mono text-slate-700 font-bold">kasir1</span> (<span class="font-mono text-slate-500 text-[11px]">kasir1@alqisma.com</span>)<br>
+                    Password: <span class="font-mono text-slate-700 font-bold">password</span>
                 </p>
             </div>
         </div>

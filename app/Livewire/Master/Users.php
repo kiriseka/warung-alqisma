@@ -16,6 +16,8 @@ class Users extends Component
 {
     public string $name = '';
 
+    public string $username = '';
+
     public string $email = '';
 
     public string $password = '';
@@ -30,7 +32,7 @@ class Users extends Component
 
     public function openModal(): void
     {
-        $this->reset(['name', 'email', 'password', 'role', 'store_id', 'editingId']);
+        $this->reset(['name', 'username', 'email', 'password', 'role', 'store_id', 'editingId']);
         $this->role = 'kasir';
         $this->showModal = true;
     }
@@ -40,6 +42,7 @@ class Users extends Component
         $user = User::findOrFail($id);
         $this->editingId = $user->id;
         $this->name = $user->name;
+        $this->username = $user->username ?? '';
         $this->email = $user->email;
         $this->password = '';
         $this->role = $user->role;
@@ -51,6 +54,7 @@ class Users extends Component
     {
         $rules = [
             'name' => 'required|string|max:255',
+            'username' => 'nullable|string|max:255|unique:users,username,'.$this->editingId,
             'email' => 'required|email|unique:users,email,'.$this->editingId,
             'role' => 'required|in:super_admin,supervisor,kasir',
             'store_id' => 'nullable|exists:stores,id',
@@ -64,6 +68,7 @@ class Users extends Component
 
         $data = [
             'name' => $this->name,
+            'username' => $this->username ?: null,
             'email' => $this->email,
             'role' => $this->role,
             'store_id' => $this->role === 'kasir' ? $this->store_id : null,
