@@ -1,0 +1,6187 @@
+[
+  {
+    "invoice_code": "INV-001",
+    "invoice_number": "T2607210148",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-07-21 11:03",
+    "total_items": 20,
+    "total_amount": 765700.0,
+    "payment_method": "CASH",
+    "cashier": "yulia",
+    "source_image": "Image (81).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0001",
+        "item_name": "JISAMSOE KRETEK 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 19500.0,
+        "discount": 0.0,
+        "subtotal": 39000.0
+      },
+      {
+        "item_id_excel": "ITM-0002",
+        "item_name": "DJARUM COKLAT 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 82500.0,
+        "discount": 0.0,
+        "subtotal": 82500.0
+      },
+      {
+        "item_id_excel": "ITM-0003",
+        "item_name": "GARAM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      },
+      {
+        "item_id_excel": "ITM-0004",
+        "item_name": "SAMPOERNA MILD MERAH 16",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 106200.0
+      },
+      {
+        "item_id_excel": "ITM-0005",
+        "item_name": "JARUM SUPER 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 115000.0,
+        "discount": 0.0,
+        "subtotal": 115000.0
+      },
+      {
+        "item_id_excel": "ITM-0006",
+        "item_name": "TEH GELAS",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 19500.0,
+        "discount": 0.0,
+        "subtotal": 19500.0
+      },
+      {
+        "item_id_excel": "ITM-0007",
+        "item_name": "SOSIS SO NICE PLES",
+        "quantity": 2.0,
+        "unit": "PLES",
+        "unit_price": 18900.0,
+        "discount": 0.0,
+        "subtotal": 37800.0
+      },
+      {
+        "item_id_excel": "ITM-0008",
+        "item_name": "NIVEA DEO LOTION SACHET 9 ML",
+        "quantity": 2.0,
+        "unit": "PCS12",
+        "unit_price": 15000.0,
+        "discount": 0.0,
+        "subtotal": 30000.0
+      },
+      {
+        "item_id_excel": "ITM-0009",
+        "item_name": "POSH DEO LOTION SAK 11 GR",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 16800.0,
+        "discount": 0.0,
+        "subtotal": 16800.0
+      },
+      {
+        "item_id_excel": "ITM-0010",
+        "item_name": "TEH SOSRO 350 ML BTL (1 KRT=12 PCS)",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 22600.0,
+        "discount": 0.0,
+        "subtotal": 22600.0
+      },
+      {
+        "item_id_excel": "ITM-0011",
+        "item_name": "ABC KECAP MEJA 135 ML",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 20500.0
+      },
+      {
+        "item_id_excel": "ITM-0012",
+        "item_name": "INDOMIE SPESIAL",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 28200.0,
+        "discount": 0.0,
+        "subtotal": 28200.0
+      },
+      {
+        "item_id_excel": "ITM-0013",
+        "item_name": "SUKSESS MIE AYAM BAWANG",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 20700.0,
+        "discount": 0.0,
+        "subtotal": 20700.0
+      },
+      {
+        "item_id_excel": "ITM-0014",
+        "item_name": "SUKSESS MIE KECAP",
+        "quantity": 1.0,
+        "unit": "PES6",
+        "unit_price": 22000.0,
+        "discount": 0.0,
+        "subtotal": 22000.0
+      },
+      {
+        "item_id_excel": "ITM-0015",
+        "item_name": "GAF TISSUE 360 (1 KRT=60 PCS)",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 18300.0,
+        "discount": 0.0,
+        "subtotal": 18300.0
+      },
+      {
+        "item_id_excel": "ITM-0016",
+        "item_name": "ROHTO COOL 8 GR JUAL RP 500",
+        "quantity": 6.0,
+        "unit": "BTL",
+        "unit_price": 4650.0,
+        "discount": 0.0,
+        "subtotal": 27900.0
+      },
+      {
+        "item_id_excel": "ITM-0017",
+        "item_name": "LILIN SUPER NAGA JUMBO N-5",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 19200.0
+      },
+      {
+        "item_id_excel": "ITM-0018",
+        "item_name": "MAMA LIME 58 G REFIL",
+        "quantity": 2.0,
+        "unit": "BD6",
+        "unit_price": 4950.0,
+        "discount": 0.0,
+        "subtotal": 9900.0
+      },
+      {
+        "item_id_excel": "ITM-0019",
+        "item_name": "GIV SABUN CAIR 60 ML RF",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0020",
+        "item_name": "JAZY MILD 16",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 21600.0,
+        "discount": 0.0,
+        "subtotal": 64800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-002",
+    "invoice_number": "T2606220036",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-22 08:37",
+    "total_items": 14,
+    "total_amount": 410300.0,
+    "payment_method": "CASH",
+    "cashier": "dinda",
+    "source_image": "Image (81).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0021",
+        "item_name": "LARUTAN BADAK 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 39300.0,
+        "discount": 0.0,
+        "subtotal": 39300.0
+      },
+      {
+        "item_id_excel": "ITM-0022",
+        "item_name": "GOOD TIME CHOCOCHIPS RP 2000",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 18700.0,
+        "discount": 0.0,
+        "subtotal": 18700.0
+      },
+      {
+        "item_id_excel": "ITM-0023",
+        "item_name": "RITZ CREAKER CHEESE PAK 27 GR",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 19800.0,
+        "discount": 0.0,
+        "subtotal": 19800.0
+      },
+      {
+        "item_id_excel": "ITM-0024",
+        "item_name": "BONTEH TEH TARIK SAK 25 G",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19300.0,
+        "discount": 0.0,
+        "subtotal": 19300.0
+      },
+      {
+        "item_id_excel": "ITM-0025",
+        "item_name": "BONTEH MATCHA SAK 25 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19000.0,
+        "discount": 0.0,
+        "subtotal": 19000.0
+      },
+      {
+        "item_id_excel": "ITM-0026",
+        "item_name": "DILAN CREAM BISKUIT BOX",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 20600.0,
+        "discount": 0.0,
+        "subtotal": 20600.0
+      },
+      {
+        "item_id_excel": "ITM-0027",
+        "item_name": "GULA SERIBU BINTANG 220 GR",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 29100.0,
+        "discount": 0.0,
+        "subtotal": 29100.0
+      },
+      {
+        "item_id_excel": "ITM-0028",
+        "item_name": "LADAKU SAK (1PK=6LSN)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 57300.0,
+        "discount": 0.0,
+        "subtotal": 57300.0
+      },
+      {
+        "item_id_excel": "ITM-0029",
+        "item_name": "INDOCAFE KOPI MIX LBR",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 16300.0,
+        "discount": 0.0,
+        "subtotal": 48900.0
+      },
+      {
+        "item_id_excel": "ITM-0030",
+        "item_name": "SUNLIGHT CAIR 92 G RF (RP 2000)",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0031",
+        "item_name": "INDOMIE SOTO",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 28000.0,
+        "discount": 0.0,
+        "subtotal": 28000.0
+      },
+      {
+        "item_id_excel": "ITM-0032",
+        "item_name": "NUVO SABUN CAIR 60 G RF",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0033",
+        "item_name": "ZZY KRETEK",
+        "quantity": 1.0,
+        "unit": "PCS5",
+        "unit_price": 43500.0,
+        "discount": 0.0,
+        "subtotal": 43500.0
+      },
+      {
+        "item_id_excel": "ITM-0034",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 49500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-003",
+    "invoice_number": null,
+    "supplier_name": "Toko Jembar",
+    "transaction_date": "2026-06-08 15:17:10",
+    "total_items": 3,
+    "total_amount": 31000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (81).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0035",
+        "item_name": "Semut 20",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 6000.0,
+        "discount": 0.0,
+        "subtotal": 12000.0
+      },
+      {
+        "item_id_excel": "ITM-0036",
+        "item_name": "Semut 24",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 6000.0,
+        "discount": 0.0,
+        "subtotal": 12000.0
+      },
+      {
+        "item_id_excel": "ITM-0037",
+        "item_name": "Cup Plastik AMDK",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-004",
+    "invoice_number": null,
+    "supplier_name": "Toko Jembar",
+    "transaction_date": "2026-06-25 14:13:43",
+    "total_items": 3,
+    "total_amount": 23000.0,
+    "payment_method": "CASH",
+    "cashier": "Firman",
+    "source_image": "Image (81).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0038",
+        "item_name": "PE piala 10x25 250 gram",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 10000.0,
+        "discount": 0.0,
+        "subtotal": 10000.0
+      },
+      {
+        "item_id_excel": "ITM-0039",
+        "item_name": "PE piala 12x30 250 gram",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 10000.0,
+        "discount": 0.0,
+        "subtotal": 10000.0
+      },
+      {
+        "item_id_excel": "ITM-0040",
+        "item_name": "Semut 15",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 3000.0,
+        "discount": 0.0,
+        "subtotal": 3000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-005",
+    "invoice_number": "Struk 35211492",
+    "supplier_name": "Dewi Sri Mart / Lukal Murah",
+    "transaction_date": "2026-06-01 11:23",
+    "total_items": 1,
+    "total_amount": 325000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (81).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0041",
+        "item_name": "LOKAL MURAH",
+        "quantity": 25.0,
+        "unit": "PCS",
+        "unit_price": 13000.0,
+        "discount": 0.0,
+        "subtotal": 325000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-006",
+    "invoice_number": "219904",
+    "supplier_name": "TSK Stationary",
+    "transaction_date": "2026-05-04 18:45",
+    "total_items": 18,
+    "total_amount": 262300.0,
+    "payment_method": "CASH",
+    "cashier": "ICA",
+    "source_image": "Image (82).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0042",
+        "item_name": "650525/SETIP 'JK' ER-105-30 HTM",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 2000.0
+      },
+      {
+        "item_id_excel": "ITM-0043",
+        "item_name": "660260/SLE 'KK' SP-82 @12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 4000.0
+      },
+      {
+        "item_id_excel": "ITM-0044",
+        "item_name": "140324/BUSA UANG BF 'GLORY'",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      },
+      {
+        "item_id_excel": "ITM-0045",
+        "item_name": "550214/CUTER JKCU-0508 @24",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      },
+      {
+        "item_id_excel": "ITM-0046",
+        "item_name": "200443/BP STOR AE-7 R BLACK 0.5 ECER",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 2400.0,
+        "discount": 0.0,
+        "subtotal": 4800.0
+      },
+      {
+        "item_id_excel": "ITM-0047",
+        "item_name": "710375/GELP KK T-100 0.5 HT",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 2500.0,
+        "discount": 0.0,
+        "subtotal": 2500.0
+      },
+      {
+        "item_id_excel": "ITM-0048",
+        "item_name": "701015/SPIDOL SNN PER [AG-12] HT",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0049",
+        "item_name": "300437/GUNT 'JK' SS-16 [LOS]",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      },
+      {
+        "item_id_excel": "ITM-0050",
+        "item_name": "430163/LABEL JK LB-2RL(12X21MM)1BRS",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 25000.0,
+        "discount": 0.0,
+        "subtotal": 25000.0
+      },
+      {
+        "item_id_excel": "ITM-0051",
+        "item_name": "430200/MSN LBL 'JK' MX-5500M-8D",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 50000.0,
+        "discount": 0.0,
+        "subtotal": 50000.0
+      },
+      {
+        "item_id_excel": "ITM-0052",
+        "item_name": "231762/CAL JK CC-30",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 83000.0,
+        "discount": 0.0,
+        "subtotal": 83000.0
+      },
+      {
+        "item_id_excel": "ITM-0053",
+        "item_name": "670230/BAK JOYKO NO.0 [PL] -24-",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      },
+      {
+        "item_id_excel": "ITM-0054",
+        "item_name": "760118/TINTA STP JK SP-14 MERAH",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      },
+      {
+        "item_id_excel": "ITM-0055",
+        "item_name": "670065/STEMPEL LUNAS 'JK' S-68 -12-",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13000.0,
+        "discount": 0.0,
+        "subtotal": 13000.0
+      },
+      {
+        "item_id_excel": "ITM-0056",
+        "item_name": "600507/PSL BESCO 2B BC-8000 HJ LSN",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 6000.0,
+        "discount": 0.0,
+        "subtotal": 6000.0
+      },
+      {
+        "item_id_excel": "ITM-0057",
+        "item_name": "275204/DESK SET JK DS-17",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13500.0,
+        "discount": 0.0,
+        "subtotal": 13500.0
+      },
+      {
+        "item_id_excel": "ITM-0058",
+        "item_name": "520211/NOTA 5X2 PLY KCL KY @240",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 3000.0,
+        "discount": 0.0,
+        "subtotal": 6000.0
+      },
+      {
+        "item_id_excel": "ITM-0059",
+        "item_name": "160107/QUARTO SUKHOI HQ 100S",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9500.0,
+        "discount": 0.0,
+        "subtotal": 9500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-007",
+    "invoice_number": "T2605110181",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-11 11:58",
+    "total_items": 15,
+    "total_amount": 575900.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (82).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0060",
+        "item_name": "DJARUM BINTANG 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 23200.0,
+        "discount": 0.0,
+        "subtotal": 46400.0
+      },
+      {
+        "item_id_excel": "ITM-0061",
+        "item_name": "GARAM SIGNATURE COKLAT FILTER",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      },
+      {
+        "item_id_excel": "ITM-0062",
+        "item_name": "GARAM SURYA 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      },
+      {
+        "item_id_excel": "ITM-0063",
+        "item_name": "JARUM SUPER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 23000.0,
+        "discount": 0.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0064",
+        "item_name": "JARUM 76 ANGET",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 13800.0,
+        "discount": 0.0,
+        "subtotal": 27600.0
+      },
+      {
+        "item_id_excel": "ITM-0065",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 33000.0
+      },
+      {
+        "item_id_excel": "ITM-0066",
+        "item_name": "SAMPOERNA MILD MERAH 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 70800.0
+      },
+      {
+        "item_id_excel": "ITM-0067",
+        "item_name": "JISAMSOE KRETEK 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 19300.0,
+        "discount": 0.0,
+        "subtotal": 38600.0
+      },
+      {
+        "item_id_excel": "ITM-0068",
+        "item_name": "GARAM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      },
+      {
+        "item_id_excel": "ITM-0069",
+        "item_name": "PARAMEK SAK",
+        "quantity": 46.0,
+        "unit": "LBR5",
+        "unit_price": 500.0,
+        "discount": 0.0,
+        "subtotal": 23000.0
+      },
+      {
+        "item_id_excel": "ITM-0070",
+        "item_name": "OSKADON BIRU",
+        "quantity": 2.0,
+        "unit": "LBR5",
+        "unit_price": 9200.0,
+        "discount": 0.0,
+        "subtotal": 18400.0
+      },
+      {
+        "item_id_excel": "ITM-0071",
+        "item_name": "BODREX",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 25900.0,
+        "discount": 0.0,
+        "subtotal": 25900.0
+      },
+      {
+        "item_id_excel": "ITM-0072",
+        "item_name": "OBP FLU",
+        "quantity": 2.0,
+        "unit": "LBR5",
+        "unit_price": 16000.0,
+        "discount": 0.0,
+        "subtotal": 32000.0
+      },
+      {
+        "item_id_excel": "ITM-0073",
+        "item_name": "ANGIN MADU",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 44400.0,
+        "discount": 0.0,
+        "subtotal": 44400.0
+      },
+      {
+        "item_id_excel": "ITM-0074",
+        "item_name": "TOLAK ANGIN CAIR (1BOX=5PCS)",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 13800.0,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-008",
+    "invoice_number": "36411AMY",
+    "supplier_name": "Dewi Sri Mart",
+    "transaction_date": "2026-06-01 11:11",
+    "total_items": 1,
+    "total_amount": 362500.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (82).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0075",
+        "item_name": "LOKAL SINGAPARNA",
+        "quantity": 25.0,
+        "unit": "PCS",
+        "unit_price": 14500.0,
+        "discount": 0.0,
+        "subtotal": 362500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-009",
+    "invoice_number": null,
+    "supplier_name": "Toko Bawang (Manual)",
+    "transaction_date": "2026-06-28",
+    "total_items": 3,
+    "total_amount": 435000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (83).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0076",
+        "item_name": "Bawang M.",
+        "quantity": 5.0,
+        "unit": "KG",
+        "unit_price": 38000.0,
+        "discount": 0.0,
+        "subtotal": 190000.0
+      },
+      {
+        "item_id_excel": "ITM-0077",
+        "item_name": "Ketumbar",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 75000.0,
+        "discount": 0.0,
+        "subtotal": 75000.0
+      },
+      {
+        "item_id_excel": "ITM-0078",
+        "item_name": "Pedes / Lada",
+        "quantity": 1.0,
+        "unit": "KG",
+        "unit_price": 170000.0,
+        "discount": 0.0,
+        "subtotal": 170000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-010",
+    "invoice_number": null,
+    "supplier_name": "Toko Rempah (Manual)",
+    "transaction_date": "2026-05-04",
+    "total_items": 5,
+    "total_amount": 1378000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (83).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0079",
+        "item_name": "B. Putih",
+        "quantity": 20.0,
+        "unit": "KG",
+        "unit_price": 25000.0,
+        "discount": 0.0,
+        "subtotal": 500000.0
+      },
+      {
+        "item_id_excel": "ITM-0080",
+        "item_name": "B. Merah",
+        "quantity": 20.0,
+        "unit": "KG",
+        "unit_price": 29000.0,
+        "discount": 0.0,
+        "subtotal": 580000.0
+      },
+      {
+        "item_id_excel": "ITM-0081",
+        "item_name": "Bombay",
+        "quantity": 1.0,
+        "unit": "KG",
+        "unit_price": 28000.0,
+        "discount": 0.0,
+        "subtotal": 28000.0
+      },
+      {
+        "item_id_excel": "ITM-0082",
+        "item_name": "Minyak",
+        "quantity": 1.0,
+        "unit": "DUS",
+        "unit_price": 205000.0,
+        "discount": 0.0,
+        "subtotal": 205000.0
+      },
+      {
+        "item_id_excel": "ITM-0083",
+        "item_name": "Gajah Terbang",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 65000.0,
+        "discount": 0.0,
+        "subtotal": 65000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-011",
+    "invoice_number": null,
+    "supplier_name": "Toko Bawang (Manual)",
+    "transaction_date": "2026-07-23",
+    "total_items": 3,
+    "total_amount": 315000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (83).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0084",
+        "item_name": "B.m (Bawang Merah)",
+        "quantity": 5.0,
+        "unit": "KG",
+        "unit_price": 27000.0,
+        "discount": 0.0,
+        "subtotal": 135000.0
+      },
+      {
+        "item_id_excel": "ITM-0085",
+        "item_name": "B.p (Bawang Putih)",
+        "quantity": 5.0,
+        "unit": "KG",
+        "unit_price": 29000.0,
+        "discount": 0.0,
+        "subtotal": 145000.0
+      },
+      {
+        "item_id_excel": "ITM-0086",
+        "item_name": "Cikur / Kencur",
+        "quantity": 1.0,
+        "unit": "KG",
+        "unit_price": 35000.0,
+        "discount": 0.0,
+        "subtotal": 35000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-012",
+    "invoice_number": null,
+    "supplier_name": "Toko Karung (Manual)",
+    "transaction_date": "-",
+    "total_items": 3,
+    "total_amount": 2045000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (83).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0087",
+        "item_name": "Karung 13.5/13",
+        "quantity": 2.0,
+        "unit": "KARUNG",
+        "unit_price": 325000.0,
+        "discount": 0.0,
+        "subtotal": 650000.0
+      },
+      {
+        "item_id_excel": "ITM-0088",
+        "item_name": "Karung 14.5/3-8",
+        "quantity": 3.0,
+        "unit": "KARUNG",
+        "unit_price": 345000.0,
+        "discount": 0.0,
+        "subtotal": 1035000.0
+      },
+      {
+        "item_id_excel": "ITM-0089",
+        "item_name": "Karung 15/14.4",
+        "quantity": 1.0,
+        "unit": "KARUNG",
+        "unit_price": 360000.0,
+        "discount": 0.0,
+        "subtotal": 360000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-013",
+    "invoice_number": null,
+    "supplier_name": "Toko Sayur / Bawang",
+    "transaction_date": "2026-06-06",
+    "total_items": 4,
+    "total_amount": 228000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (84).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0090",
+        "item_name": "B.m (Bawang Merah)",
+        "quantity": 3.0,
+        "unit": "KG",
+        "unit_price": 45000.0,
+        "discount": 0.0,
+        "subtotal": 135000.0
+      },
+      {
+        "item_id_excel": "ITM-0091",
+        "item_name": "Bombay",
+        "quantity": 1.5,
+        "unit": "KG",
+        "unit_price": 28000.0,
+        "discount": 0.0,
+        "subtotal": 42000.0
+      },
+      {
+        "item_id_excel": "ITM-0092",
+        "item_name": "Asam",
+        "quantity": 3.0,
+        "unit": "PACK",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 15000.0
+      },
+      {
+        "item_id_excel": "ITM-0093",
+        "item_name": "K. Safe",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 36000.0,
+        "discount": 0.0,
+        "subtotal": 36000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-014",
+    "invoice_number": null,
+    "supplier_name": "Toko Cikoneng (Kerabat Telur)",
+    "transaction_date": "2026-06-19",
+    "total_items": 1,
+    "total_amount": 367500.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (84).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0094",
+        "item_name": "Telur Ayam",
+        "quantity": 15.0,
+        "unit": "KG",
+        "unit_price": 24500.0,
+        "discount": 0.0,
+        "subtotal": 367500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-015",
+    "invoice_number": "FKT:0002160270",
+    "supplier_name": "PD. BUDIJANTO",
+    "transaction_date": "2026-07-09 10:52:53",
+    "total_items": 4,
+    "total_amount": 1095300.0,
+    "payment_method": "CASH",
+    "cashier": "CSA8",
+    "source_image": "Image (84).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0095",
+        "item_name": "TERIGU DAHLIA 25KG",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 184500.0,
+        "discount": 0.0,
+        "subtotal": 184500.0
+      },
+      {
+        "item_id_excel": "ITM-0096",
+        "item_name": "GULA RAJA GULA 50KG",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 825000.0,
+        "discount": 0.0,
+        "subtotal": 825000.0
+      },
+      {
+        "item_id_excel": "ITM-0097",
+        "item_name": "BUMBU ATOM BULAN 7G",
+        "quantity": 3.0,
+        "unit": "PAK",
+        "unit_price": 14600.0,
+        "discount": 0.0,
+        "subtotal": 43800.0
+      },
+      {
+        "item_id_excel": "ITM-0098",
+        "item_name": "AIDA KECIL 25G",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 21000.0,
+        "discount": 0.0,
+        "subtotal": 42000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-016",
+    "invoice_number": "FKT:0002160274",
+    "supplier_name": "PD. BUDIJANTO",
+    "transaction_date": "2026-07-09 10:57:53",
+    "total_items": 1,
+    "total_amount": 124000.0,
+    "payment_method": "CASH",
+    "cashier": "CSA8",
+    "source_image": "Image (84).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0099",
+        "item_name": "SANTAN CAIR SASA 65G +GELAS",
+        "quantity": 1.0,
+        "unit": "CTN",
+        "unit_price": 124000.0,
+        "discount": 0.0,
+        "subtotal": 124000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-017",
+    "invoice_number": "5462",
+    "supplier_name": "DS GROSIR",
+    "transaction_date": "2026-06-05 16:18",
+    "total_items": 2,
+    "total_amount": 101000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (84).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0100",
+        "item_name": "Saos Swan",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 49000.0,
+        "discount": 0.0,
+        "subtotal": 49000.0
+      },
+      {
+        "item_id_excel": "ITM-0101",
+        "item_name": "Saori Tiram",
+        "quantity": 2.0,
+        "unit": "GANTUNG",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-018",
+    "invoice_number": "JLBa26053155",
+    "supplier_name": "Toko Zilan",
+    "transaction_date": "2026-05-12 10:34:13",
+    "total_items": 1,
+    "total_amount": 43000.0,
+    "payment_method": "CASH",
+    "cashier": "a",
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0102",
+        "item_name": "FOAM MANGKOK MEGA",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 43000.0,
+        "discount": 0.0,
+        "subtotal": 43000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-019",
+    "invoice_number": "940151",
+    "supplier_name": "Payeng Abadi",
+    "transaction_date": "2026-05-26 12:16",
+    "total_items": 8,
+    "total_amount": 1049100.0,
+    "payment_method": "CASH",
+    "cashier": "ERI",
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0103",
+        "item_name": "BAL TRIGU DAHLIA",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 181500.0,
+        "discount": 0.0,
+        "subtotal": 181500.0
+      },
+      {
+        "item_id_excel": "ITM-0104",
+        "item_name": "PAK JANAKA 12",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 97200.0,
+        "discount": 0.0,
+        "subtotal": 97200.0
+      },
+      {
+        "item_id_excel": "ITM-0105",
+        "item_name": "PAK ZZY KRETEK 12",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 85500.0,
+        "discount": 0.0,
+        "subtotal": 85500.0
+      },
+      {
+        "item_id_excel": "ITM-0106",
+        "item_name": "PAK JAZY (MERAH) FILTER12",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 165200.0,
+        "discount": 0.0,
+        "subtotal": 165200.0
+      },
+      {
+        "item_id_excel": "ITM-0107",
+        "item_name": "PAK JAZY MAX HITAM 12",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 165200.0,
+        "discount": 0.0,
+        "subtotal": 165200.0
+      },
+      {
+        "item_id_excel": "ITM-0108",
+        "item_name": "PAK ROKOK BHUMI 12 BTG",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 88600.0,
+        "discount": 0.0,
+        "subtotal": 88600.0
+      },
+      {
+        "item_id_excel": "ITM-0109",
+        "item_name": "PAK ROTAMA KUNING",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 79700.0,
+        "discount": 0.0,
+        "subtotal": 79700.0
+      },
+      {
+        "item_id_excel": "ITM-0110",
+        "item_name": "PAK CAMEL PURPLE 12BTG",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 186200.0,
+        "discount": 0.0,
+        "subtotal": 186200.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-020",
+    "invoice_number": "260501422",
+    "supplier_name": "SL PUTRA TOKO KELONTONGAN",
+    "transaction_date": "2026-05-09 15:51",
+    "total_items": 5,
+    "total_amount": 265000.0,
+    "payment_method": "CASH",
+    "cashier": "Rifda A",
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0111",
+        "item_name": "RAJA GULA",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 87000.0,
+        "discount": 0.0,
+        "subtotal": 87000.0
+      },
+      {
+        "item_id_excel": "ITM-0112",
+        "item_name": "ACI TROMPE",
+        "quantity": 5.0,
+        "unit": "KG",
+        "unit_price": 10000.0,
+        "discount": 0.0,
+        "subtotal": 50000.0
+      },
+      {
+        "item_id_excel": "ITM-0113",
+        "item_name": "GULA MERAH GENI",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 80000.0,
+        "discount": 0.0,
+        "subtotal": 80000.0
+      },
+      {
+        "item_id_excel": "ITM-0114",
+        "item_name": "ROYCO AYAM",
+        "quantity": 5.0,
+        "unit": "Renceng",
+        "unit_price": 4800.0,
+        "discount": 0.0,
+        "subtotal": 24000.0
+      },
+      {
+        "item_id_excel": "ITM-0115",
+        "item_name": "ROYCO SAPI",
+        "quantity": 5.0,
+        "unit": "Renceng",
+        "unit_price": 4800.0,
+        "discount": 0.0,
+        "subtotal": 24000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-021",
+    "invoice_number": "2026012695",
+    "supplier_name": "TOKO PLASTIK CEMERLANG",
+    "transaction_date": "2026-05-04",
+    "total_items": 5,
+    "total_amount": 70500.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0116",
+        "item_name": "PE 10x25",
+        "quantity": 0.75,
+        "unit": "KG",
+        "unit_price": 13500.0,
+        "discount": 0.0,
+        "subtotal": 40500.0
+      },
+      {
+        "item_id_excel": "ITM-0117",
+        "item_name": "botol 15",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0118",
+        "item_name": "botol 24",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9000.0,
+        "discount": 0.0,
+        "subtotal": 9000.0
+      },
+      {
+        "item_id_excel": "ITM-0119",
+        "item_name": "Bebek 20",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      },
+      {
+        "item_id_excel": "ITM-0120",
+        "item_name": "karet kuning",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-022",
+    "invoice_number": null,
+    "supplier_name": "Toko Jembar",
+    "transaction_date": "2026-05-20 13:05:38",
+    "total_items": 2,
+    "total_amount": 36000.0,
+    "payment_method": "CASH",
+    "cashier": "Rizki",
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0121",
+        "item_name": "Politbag 60x100",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 30000.0,
+        "discount": 0.0,
+        "subtotal": 30000.0
+      },
+      {
+        "item_id_excel": "ITM-0122",
+        "item_name": "Semut 24",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 6000.0,
+        "discount": 0.0,
+        "subtotal": 6000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-023",
+    "invoice_number": null,
+    "supplier_name": "Toko Jembar",
+    "transaction_date": "2026-05-05 14:39:50",
+    "total_items": 3,
+    "total_amount": 64840.0,
+    "payment_method": "CASH",
+    "cashier": "Rizki",
+    "source_image": "Image (85).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0123",
+        "item_name": "Capung 26",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 16112.0,
+        "discount": 0.0,
+        "subtotal": 16112.0
+      },
+      {
+        "item_id_excel": "ITM-0124",
+        "item_name": "Semut 30",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 26468.0,
+        "discount": 0.0,
+        "subtotal": 26468.0
+      },
+      {
+        "item_id_excel": "ITM-0125",
+        "item_name": "rice bowl 360 ml",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 22260.0,
+        "discount": 0.0,
+        "subtotal": 22260.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-024",
+    "invoice_number": "T2605180131",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-18 11:01",
+    "total_items": 16,
+    "total_amount": 484500.0,
+    "payment_method": "CASH",
+    "cashier": "novi",
+    "source_image": "Image (86).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0126",
+        "item_name": "INDOMIE GORENG",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 114900.0,
+        "discount": 0.0,
+        "subtotal": 114900.0
+      },
+      {
+        "item_id_excel": "ITM-0127",
+        "item_name": "ZZY KRETEK",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 8700.0,
+        "discount": 0.0,
+        "subtotal": 17400.0
+      },
+      {
+        "item_id_excel": "ITM-0128",
+        "item_name": "JANAKA 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 12000.0,
+        "discount": 0.0,
+        "subtotal": 24000.0
+      },
+      {
+        "item_id_excel": "ITM-0129",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 33000.0
+      },
+      {
+        "item_id_excel": "ITM-0130",
+        "item_name": "DAIA PK 46 GR BG/SFTN/PT(1LB=6PCS)",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 14900.0,
+        "discount": 0.0,
+        "subtotal": 14900.0
+      },
+      {
+        "item_id_excel": "ITM-0131",
+        "item_name": "WINGS BIRU 500 K",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 0.0
+      },
+      {
+        "item_id_excel": "ITM-0132",
+        "item_name": "WINGS KMI 500 K KN/PT/LM/UG",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 6000.0
+      },
+      {
+        "item_id_excel": "ITM-0133",
+        "item_name": "DAIA MB (SJ) 23 GR BG/SFTN/PT(1LB=6PCS)",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 2900.0,
+        "discount": 0.0,
+        "subtotal": 8700.0
+      },
+      {
+        "item_id_excel": "ITM-0134",
+        "item_name": "KLIN PEMBERSIH LANTAI 60 ML RF",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 5400.0,
+        "discount": 0.0,
+        "subtotal": 5400.0
+      },
+      {
+        "item_id_excel": "ITM-0135",
+        "item_name": "MAMA JERUK NIPIS 230 G (RP 4000)",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 3100.0,
+        "discount": 0.0,
+        "subtotal": 9300.0
+      },
+      {
+        "item_id_excel": "ITM-0136",
+        "item_name": "INDOMIE GORENG JUMBO",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 24000.0
+      },
+      {
+        "item_id_excel": "ITM-0137",
+        "item_name": "BONCABE SAMBAL TABUR SAK (1 PK=2 LBR)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 18700.0,
+        "discount": 0.0,
+        "subtotal": 18700.0
+      },
+      {
+        "item_id_excel": "ITM-0138",
+        "item_name": "GOOD DAY CHOCOCINO (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 43200.0,
+        "discount": 0.0,
+        "subtotal": 43200.0
+      },
+      {
+        "item_id_excel": "ITM-0139",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 98900.0,
+        "discount": 0.0,
+        "subtotal": 98900.0
+      },
+      {
+        "item_id_excel": "ITM-0140",
+        "item_name": "BONTEH TEH TARIK SAK 25 G",
+        "quantity": 2.0,
+        "unit": "LBR",
+        "unit_price": 20100.0,
+        "discount": 0.0,
+        "subtotal": 40200.0
+      },
+      {
+        "item_id_excel": "ITM-0141",
+        "item_name": "BONTEH MATCHA SAK 25 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19900.0,
+        "discount": 0.0,
+        "subtotal": 19900.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-025",
+    "invoice_number": null,
+    "supplier_name": "Indis (Indo Digital Industri)",
+    "transaction_date": "2026-05-04",
+    "total_items": 1,
+    "total_amount": 126500.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (86).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0142",
+        "item_name": "Banner 5.5 x 1 Meter",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 126500.0,
+        "discount": 0.0,
+        "subtotal": 126500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-026",
+    "invoice_number": null,
+    "supplier_name": "Nota Minyak (Manual Ibu)",
+    "transaction_date": "2026-05-04",
+    "total_items": 2,
+    "total_amount": 595500.0,
+    "payment_method": "CASH",
+    "cashier": "Joe Hong Bit",
+    "source_image": "Image (86).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0143",
+        "item_name": "25 Lg MB",
+        "quantity": 25.0,
+        "unit": "PCS",
+        "unit_price": 19850.0,
+        "discount": 0.0,
+        "subtotal": 496250.0
+      },
+      {
+        "item_id_excel": "ITM-0144",
+        "item_name": "5 Lg MB",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 19850.0,
+        "discount": 0.0,
+        "subtotal": 99250.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-027",
+    "invoice_number": null,
+    "supplier_name": "Toko Jembar",
+    "transaction_date": "2026-05-26 15:28:36",
+    "total_items": 1,
+    "total_amount": 20955.0,
+    "payment_method": "CASH",
+    "cashier": "Firman",
+    "source_image": "Image (86).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0145",
+        "item_name": "Capung 24",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 6985.0,
+        "discount": 0.0,
+        "subtotal": 20955.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-028",
+    "invoice_number": null,
+    "supplier_name": "Nota Minuman / UHT (Manual)",
+    "transaction_date": "2026-03-09",
+    "total_items": 11,
+    "total_amount": 897600.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (87).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0146",
+        "item_name": "UHT B",
+        "quantity": 16.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 112000.0
+      },
+      {
+        "item_id_excel": "ITM-0147",
+        "item_name": "Oatmilk",
+        "quantity": 4.0,
+        "unit": "PCS",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 28000.0
+      },
+      {
+        "item_id_excel": "ITM-0148",
+        "item_name": "Bikes",
+        "quantity": 7.0,
+        "unit": "PCS",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 56000.0
+      },
+      {
+        "item_id_excel": "ITM-0149",
+        "item_name": "Sos",
+        "quantity": 12.0,
+        "unit": "PCS",
+        "unit_price": 7500.0,
+        "discount": 0.0,
+        "subtotal": 90000.0
+      },
+      {
+        "item_id_excel": "ITM-0150",
+        "item_name": "Sticks",
+        "quantity": 25.0,
+        "unit": "PCS",
+        "unit_price": 2400.0,
+        "discount": 0.0,
+        "subtotal": 60000.0
+      },
+      {
+        "item_id_excel": "ITM-0151",
+        "item_name": "UHT U",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 28000.0,
+        "discount": 0.0,
+        "subtotal": 56000.0
+      },
+      {
+        "item_id_excel": "ITM-0152",
+        "item_name": "Cube",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 19200.0
+      },
+      {
+        "item_id_excel": "ITM-0153",
+        "item_name": "Azery",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7500.0,
+        "discount": 0.0,
+        "subtotal": 7500.0
+      },
+      {
+        "item_id_excel": "ITM-0154",
+        "item_name": "Yangou",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7500.0,
+        "discount": 0.0,
+        "subtotal": 7500.0
+      },
+      {
+        "item_id_excel": "ITM-0155",
+        "item_name": "Hothit",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8500.0,
+        "discount": 0.0,
+        "subtotal": 8500.0
+      },
+      {
+        "item_id_excel": "ITM-0156",
+        "item_name": "Tek-kau",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 4000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-029",
+    "invoice_number": null,
+    "supplier_name": "Toko Cikoneng (Kerabat Telur)",
+    "transaction_date": "2026-06-28",
+    "total_items": 1,
+    "total_amount": 705000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (87).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0157",
+        "item_name": "Telur Ayam",
+        "quantity": 30.0,
+        "unit": "KG",
+        "unit_price": 23500.0,
+        "discount": 0.0,
+        "subtotal": 705000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-030",
+    "invoice_number": "Z.2026-0512-633",
+    "supplier_name": "PT. MAKMUR SUKSES ABADI BERSAMA INDONESIA",
+    "transaction_date": "2026-05-12",
+    "total_items": 11,
+    "total_amount": 1079800.0,
+    "payment_method": "CASH",
+    "cashier": "Eryy",
+    "source_image": "Image (87).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0158",
+        "item_name": "AICE AICE CRISPY BALLS COOKIES",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 118500.0,
+        "discount": 0.0,
+        "subtotal": 118500.0
+      },
+      {
+        "item_id_excel": "ITM-0159",
+        "item_name": "AICE Aice Semangka",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 77500.0,
+        "discount": 0.0,
+        "subtotal": 77500.0
+      },
+      {
+        "item_id_excel": "ITM-0160",
+        "item_name": "AICE AICE Nanas",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 77500.0,
+        "discount": 0.0,
+        "subtotal": 77500.0
+      },
+      {
+        "item_id_excel": "ITM-0161",
+        "item_name": "AICE AICE Miki Miki",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 96000.0,
+        "discount": 0.0,
+        "subtotal": 96000.0
+      },
+      {
+        "item_id_excel": "ITM-0162",
+        "item_name": "AICE AICE Sweet Corn",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 96000.0,
+        "discount": 0.0,
+        "subtotal": 96000.0
+      },
+      {
+        "item_id_excel": "ITM-0163",
+        "item_name": "AICE AICE MOCHI Vanilla",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 92500.0,
+        "discount": 0.0,
+        "subtotal": 92500.0
+      },
+      {
+        "item_id_excel": "ITM-0164",
+        "item_name": "AICE Aice Choco Malt Stick",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 80000.0,
+        "discount": 0.0,
+        "subtotal": 80000.0
+      },
+      {
+        "item_id_excel": "ITM-0165",
+        "item_name": "AICE AICE Strawbery Crispy 40",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 126400.0,
+        "discount": 0.0,
+        "subtotal": 126400.0
+      },
+      {
+        "item_id_excel": "ITM-0166",
+        "item_name": "AICE AICE Taro Crispy",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 126400.0,
+        "discount": 0.0,
+        "subtotal": 126400.0
+      },
+      {
+        "item_id_excel": "ITM-0167",
+        "item_name": "AICE AICE Sundae Choclate Cup",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 97000.0,
+        "discount": 0.0,
+        "subtotal": 97000.0
+      },
+      {
+        "item_id_excel": "ITM-0168",
+        "item_name": "AICE AICE 2 Colors Choclate St",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 92000.0,
+        "discount": 0.0,
+        "subtotal": 92000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-031",
+    "invoice_number": "7302970SIV-2629462",
+    "supplier_name": "FATARINDO CEMERLANG (Coca-Cola)",
+    "transaction_date": "2026-04-29",
+    "total_items": 17,
+    "total_amount": 769872.0,
+    "payment_method": "CASH",
+    "cashier": "ASEP KUSMAWAN",
+    "source_image": "Image (88).jpg / Image (89).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0169",
+        "item_name": "970500 300 PET X12 NUTRIBOOST STBRY",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 66700.0,
+        "discount": 1334.0,
+        "subtotal": 65366.0
+      },
+      {
+        "item_id_excel": "ITM-0170",
+        "item_name": "970499 300 PET X12 NUTRIBOOST ORG",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 66700.0,
+        "discount": 1334.0,
+        "subtotal": 65366.0
+      },
+      {
+        "item_id_excel": "ITM-0171",
+        "item_name": "970306 1.5 PET X12 ADES",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 62601.0,
+        "discount": 15601.0,
+        "subtotal": 47000.0
+      },
+      {
+        "item_id_excel": "ITM-0172",
+        "item_name": "971176 500 PET X12 FRESTEA APPLE LEMONGRASS",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 60600.0,
+        "discount": 1212.0,
+        "subtotal": 59388.0
+      },
+      {
+        "item_id_excel": "ITM-0173",
+        "item_name": "971205 350 PET X12 FRESTEA JASMINE LYCHEE HONEY",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 38400.0,
+        "discount": 768.0,
+        "subtotal": 37632.0
+      },
+      {
+        "item_id_excel": "ITM-0174",
+        "item_name": "970293 600 PET X24 ADES",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 59600.0,
+        "discount": 14600.0,
+        "subtotal": 45000.0
+      },
+      {
+        "item_id_excel": "ITM-0175",
+        "item_name": "971208 350 PET X12 FRESTEA GREEN HONEY MINT NEW",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 38400.0,
+        "discount": 768.0,
+        "subtotal": 37632.0
+      },
+      {
+        "item_id_excel": "ITM-0176",
+        "item_name": "970929 300 PET X12 MMP ORG RELAUNCH",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 55600.0,
+        "discount": 1112.0,
+        "subtotal": 54488.0
+      },
+      {
+        "item_id_excel": "ITM-0177",
+        "item_name": "971028 250 PET X12 SPRITE CLR ASSP",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 32300.0,
+        "discount": 300.0,
+        "subtotal": 32000.0
+      },
+      {
+        "item_id_excel": "ITM-0178",
+        "item_name": "971040 390 PET X12 FANTA ORANGE VITC",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 49000.0,
+        "discount": 3000.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0179",
+        "item_name": "971007 250 PET X12 COCA-COLA ASSP",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 32300.0,
+        "discount": 300.0,
+        "subtotal": 32000.0
+      },
+      {
+        "item_id_excel": "ITM-0180",
+        "item_name": "970649 390 PET X12 FANTA STBRY",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 49000.0,
+        "discount": 3000.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0181",
+        "item_name": "970664 250 PET X12 FANTA SODAWATER",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 32300.0,
+        "discount": 300.0,
+        "subtotal": 32000.0
+      },
+      {
+        "item_id_excel": "ITM-0182",
+        "item_name": "971024 390 PET X12 SPRITE",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 49000.0,
+        "discount": 3000.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0183",
+        "item_name": "971009 250 PET X12 FANTA STBR ASSP",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 32300.0,
+        "discount": 300.0,
+        "subtotal": 32000.0
+      },
+      {
+        "item_id_excel": "ITM-0184",
+        "item_name": "970623 390 PET X12 FANTA GRAPE",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 49000.0,
+        "discount": 3000.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0185",
+        "item_name": "970648 390 PET X12 COCA-COLA",
+        "quantity": 1.0,
+        "unit": "CS",
+        "unit_price": 49000.0,
+        "discount": 3000.0,
+        "subtotal": 46000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-032",
+    "invoice_number": null,
+    "supplier_name": "Toko Minyak Kita (Manual)",
+    "transaction_date": "2026-05-26",
+    "total_items": 1,
+    "total_amount": 240000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (89).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0186",
+        "item_name": "M. kita 1L",
+        "quantity": 1.0,
+        "unit": "DUS",
+        "unit_price": 240000.0,
+        "discount": 0.0,
+        "subtotal": 240000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-033",
+    "invoice_number": "230726018/F",
+    "supplier_name": "MATAHARI PAGI II",
+    "transaction_date": "2026-07-23",
+    "total_items": 5,
+    "total_amount": 144500.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (89).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0187",
+        "item_name": "kerupuk-MP BAWANG @2KG",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 35000.0,
+        "discount": 0.0,
+        "subtotal": 35000.0
+      },
+      {
+        "item_id_excel": "ITM-0188",
+        "item_name": "kerupuk-MP KUNING @2KG",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 35000.0,
+        "discount": 0.0,
+        "subtotal": 35000.0
+      },
+      {
+        "item_id_excel": "ITM-0189",
+        "item_name": "mie-MIE IKAT BULAN",
+        "quantity": 1.0,
+        "unit": "IKAT",
+        "unit_price": 21000.0,
+        "discount": 0.0,
+        "subtotal": 21000.0
+      },
+      {
+        "item_id_excel": "ITM-0190",
+        "item_name": "macaroni-DS HIJAU",
+        "quantity": 1.0,
+        "unit": "KG",
+        "unit_price": 18500.0,
+        "discount": 0.0,
+        "subtotal": 18500.0
+      },
+      {
+        "item_id_excel": "ITM-0191",
+        "item_name": "kerupuk-MP PUTIH @2KG",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 35000.0,
+        "discount": 0.0,
+        "subtotal": 35000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-034",
+    "invoice_number": "230726019/F",
+    "supplier_name": "MATAHARI PAGI II",
+    "transaction_date": "2026-07-23",
+    "total_items": 1,
+    "total_amount": 120000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (90).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0192",
+        "item_name": "kerupuk-LIDAH JUMBO TEBEL",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 120000.0,
+        "discount": 0.0,
+        "subtotal": 120000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-035",
+    "invoice_number": null,
+    "supplier_name": "Toko Plastik Jembar",
+    "transaction_date": "2026-05-12",
+    "total_items": 3,
+    "total_amount": 18000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (90).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0193",
+        "item_name": "Plastik 7x10",
+        "quantity": 1.0,
+        "unit": "PACK",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      },
+      {
+        "item_id_excel": "ITM-0194",
+        "item_name": "Plastik 10x15",
+        "quantity": 1.0,
+        "unit": "PACK",
+        "unit_price": 13000.0,
+        "discount": 0.0,
+        "subtotal": 13000.0
+      },
+      {
+        "item_id_excel": "ITM-0195",
+        "item_name": "Sendok Plastik",
+        "quantity": 1.0,
+        "unit": "PACK",
+        "unit_price": 7000.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-036",
+    "invoice_number": null,
+    "supplier_name": "Toko Bawang (Manual)",
+    "transaction_date": "2026-07-09",
+    "total_items": 1,
+    "total_amount": 175000.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "Image (90).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0196",
+        "item_name": "B.m (Bawang Merah)",
+        "quantity": 5.0,
+        "unit": "KG",
+        "unit_price": 35000.0,
+        "discount": 0.0,
+        "subtotal": 175000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-037",
+    "invoice_number": "T2607060167",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-07-06 12:23",
+    "total_items": 30,
+    "total_amount": 1265200.0,
+    "payment_method": "CASH",
+    "cashier": "rika",
+    "source_image": "Image (91).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0197",
+        "item_name": "JAZY MAX 12",
+        "quantity": 1.0,
+        "unit": "SLOP",
+        "unit_price": 165800.0,
+        "discount": 0.0,
+        "subtotal": 165800.0
+      },
+      {
+        "item_id_excel": "ITM-0198",
+        "item_name": "BHUMI KRETEK 12",
+        "quantity": 1.0,
+        "unit": "SLOP",
+        "unit_price": 89200.0,
+        "discount": 0.0,
+        "subtotal": 89200.0
+      },
+      {
+        "item_id_excel": "ITM-0199",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 49500.0
+      },
+      {
+        "item_id_excel": "ITM-0200",
+        "item_name": "SAMPOERNA MILD MERAH 16",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 106200.0
+      },
+      {
+        "item_id_excel": "ITM-0201",
+        "item_name": "ZZY KRETEK",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 26700.0
+      },
+      {
+        "item_id_excel": "ITM-0202",
+        "item_name": "SAKURA MI SEBLAK",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 64600.0,
+        "discount": 0.0,
+        "subtotal": 64600.0
+      },
+      {
+        "item_id_excel": "ITM-0203",
+        "item_name": "SAKURA MI GORENG",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 66500.0,
+        "discount": 0.0,
+        "subtotal": 66500.0
+      },
+      {
+        "item_id_excel": "ITM-0204",
+        "item_name": "GURIBEE SNACK 18 GR (1KRT=4LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 16500.0
+      },
+      {
+        "item_id_excel": "ITM-0205",
+        "item_name": "FRENCH FRIES 15 GR (RP 2000)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 17800.0,
+        "discount": 0.0,
+        "subtotal": 17800.0
+      },
+      {
+        "item_id_excel": "ITM-0206",
+        "item_name": "PROCHIZ CHEESE SNACK 16 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16100.0,
+        "discount": 0.0,
+        "subtotal": 16100.0
+      },
+      {
+        "item_id_excel": "ITM-0207",
+        "item_name": "LARUTAN BADAK 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 39300.0,
+        "discount": 0.0,
+        "subtotal": 39300.0
+      },
+      {
+        "item_id_excel": "ITM-0208",
+        "item_name": "MAMA JERUK NIPIS 610 G",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 49900.0,
+        "discount": 0.0,
+        "subtotal": 49900.0
+      },
+      {
+        "item_id_excel": "ITM-0209",
+        "item_name": "ROSINA GULA 200 GR",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 26200.0,
+        "discount": 0.0,
+        "subtotal": 26200.0
+      },
+      {
+        "item_id_excel": "ITM-0210",
+        "item_name": "GOOD DAY FREZE",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 68700.0,
+        "discount": 0.0,
+        "subtotal": 68700.0
+      },
+      {
+        "item_id_excel": "ITM-0211",
+        "item_name": "TORABIKA CREAMY LATTE (1LBR=10PC)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16300.0,
+        "discount": 0.0,
+        "subtotal": 16300.0
+      },
+      {
+        "item_id_excel": "ITM-0212",
+        "item_name": "DRINK BENG BENG SAK 27 GR(1KRT=12LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 21500.0,
+        "discount": 0.0,
+        "subtotal": 21500.0
+      },
+      {
+        "item_id_excel": "ITM-0213",
+        "item_name": "GOOD DAY KOREAN BUTTERSCOTCH",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 43200.0,
+        "discount": 0.0,
+        "subtotal": 43200.0
+      },
+      {
+        "item_id_excel": "ITM-0214",
+        "item_name": "TOP KOPI GULA AREN",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16900.0,
+        "discount": 0.0,
+        "subtotal": 16900.0
+      },
+      {
+        "item_id_excel": "ITM-0215",
+        "item_name": "INDOMIE GR AYAM GEPREK",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 29500.0,
+        "discount": 0.0,
+        "subtotal": 29500.0
+      },
+      {
+        "item_id_excel": "ITM-0216",
+        "item_name": "INDOMIE KARI AYAM",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 29800.0,
+        "discount": 0.0,
+        "subtotal": 29800.0
+      },
+      {
+        "item_id_excel": "ITM-0217",
+        "item_name": "INDOMIE GORENG",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 29300.0,
+        "discount": 0.0,
+        "subtotal": 29300.0
+      },
+      {
+        "item_id_excel": "ITM-0218",
+        "item_name": "SUKSESS MIE 3R RENDANG",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 3700.0,
+        "discount": 0.0,
+        "subtotal": 11100.0
+      },
+      {
+        "item_id_excel": "ITM-0219",
+        "item_name": "LUWAK TARIK MALAKA (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 15800.0,
+        "discount": 0.0,
+        "subtotal": 15800.0
+      },
+      {
+        "item_id_excel": "ITM-0220",
+        "item_name": "DANCOW INSTAN SAK(1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 36100.0,
+        "discount": 0.0,
+        "subtotal": 36100.0
+      },
+      {
+        "item_id_excel": "ITM-0221",
+        "item_name": "NICE TISSUE 360'S (1 KRT=60 PCS)",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 35100.0,
+        "discount": 0.0,
+        "subtotal": 35100.0
+      },
+      {
+        "item_id_excel": "ITM-0222",
+        "item_name": "SUN KARA KOTAK 110 ML(1KRT=24 PCS)",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 32100.0,
+        "discount": 0.0,
+        "subtotal": 32100.0
+      },
+      {
+        "item_id_excel": "ITM-0223",
+        "item_name": "BENDERA KRIMER KALENG",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 11600.0,
+        "discount": 0.0,
+        "subtotal": 34800.0
+      },
+      {
+        "item_id_excel": "ITM-0224",
+        "item_name": "BENDERA COKLAT KALENG",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 35100.0,
+        "discount": 0.0,
+        "subtotal": 35100.0
+      },
+      {
+        "item_id_excel": "ITM-0225",
+        "item_name": "GOLDA LATTE 200 ML BOTOL",
+        "quantity": 2.0,
+        "unit": "PCS6",
+        "unit_price": 17450.0,
+        "discount": 0.0,
+        "subtotal": 34900.0
+      },
+      {
+        "item_id_excel": "ITM-0226",
+        "item_name": "SASA 500 S (1PK=30PCS)",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 40700.0,
+        "discount": 0.0,
+        "subtotal": 40700.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-038",
+    "invoice_number": "T2605060217",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-06 13:29",
+    "total_items": 28,
+    "total_amount": 447768.0,
+    "payment_method": "CASH",
+    "cashier": "ika",
+    "source_image": "Image (92).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0227",
+        "item_name": "MAX TEA LEMON",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 13800.0,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      },
+      {
+        "item_id_excel": "ITM-0228",
+        "item_name": "SUN SAK CPR (1 LB=8PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 10700.0,
+        "discount": 0.0,
+        "subtotal": 10700.0
+      },
+      {
+        "item_id_excel": "ITM-0229",
+        "item_name": "DANCOW INSTAN SAK (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 36100.0,
+        "discount": 0.0,
+        "subtotal": 36100.0
+      },
+      {
+        "item_id_excel": "ITM-0230",
+        "item_name": "ANGET SARI SUSU JAHE (1 BAL=5 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 11200.0,
+        "discount": 0.0,
+        "subtotal": 11200.0
+      },
+      {
+        "item_id_excel": "ITM-0231",
+        "item_name": "POP MIE KECIL AB/BASO/SOTO (ISI 12 PCS)",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 3200.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0232",
+        "item_name": "AMH JAHE MERAH ORIGINAL",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0233",
+        "item_name": "NICE TISSUE 360'S (1 KRT=60 PCS)",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 17900.0,
+        "discount": 0.0,
+        "subtotal": 17900.0
+      },
+      {
+        "item_id_excel": "ITM-0234",
+        "item_name": "MIE TELUR 3 AYAM KECIL RP 2500",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 6400.0,
+        "discount": 0.0,
+        "subtotal": 6400.0
+      },
+      {
+        "item_id_excel": "ITM-0235",
+        "item_name": "DAPUR KITA SANTAN BUBUK 11 GR",
+        "quantity": 2.0,
+        "unit": "LBR",
+        "unit_price": 8400.0,
+        "discount": 0.0,
+        "subtotal": 16800.0
+      },
+      {
+        "item_id_excel": "ITM-0236",
+        "item_name": "RECIPES SAK 15 GR (1LBR=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 9200.0,
+        "discount": 0.0,
+        "subtotal": 9200.0
+      },
+      {
+        "item_id_excel": "ITM-0237",
+        "item_name": "TEA JUS SAK",
+        "quantity": 4.0,
+        "unit": "LBR",
+        "unit_price": 3167.0,
+        "discount": 0.0,
+        "subtotal": 12668.0
+      },
+      {
+        "item_id_excel": "ITM-0238",
+        "item_name": "SIMAS PALMIA 200 GR",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 37800.0,
+        "discount": 0.0,
+        "subtotal": 37800.0
+      },
+      {
+        "item_id_excel": "ITM-0239",
+        "item_name": "SIDO MUNCUL SUSU JAHE",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16100.0,
+        "discount": 0.0,
+        "subtotal": 16100.0
+      },
+      {
+        "item_id_excel": "ITM-0240",
+        "item_name": "DESAKU KUNYIT BUBUK 5 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 10100.0,
+        "discount": 0.0,
+        "subtotal": 10100.0
+      },
+      {
+        "item_id_excel": "ITM-0241",
+        "item_name": "AMH JAHE MERAH SUSU 21 G",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 9700.0,
+        "discount": 0.0,
+        "subtotal": 9700.0
+      },
+      {
+        "item_id_excel": "ITM-0242",
+        "item_name": "ROSINA SANTAN BUBUK 12 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8400.0,
+        "discount": 0.0,
+        "subtotal": 8400.0
+      },
+      {
+        "item_id_excel": "ITM-0243",
+        "item_name": "CHOCOLATOS DRINK CREAMY SAK 27 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19500.0,
+        "discount": 0.0,
+        "subtotal": 19500.0
+      },
+      {
+        "item_id_excel": "ITM-0244",
+        "item_name": "POP ICE",
+        "quantity": 4.0,
+        "unit": "LBR",
+        "unit_price": 11300.0,
+        "discount": 0.0,
+        "subtotal": 45200.0
+      },
+      {
+        "item_id_excel": "ITM-0245",
+        "item_name": "YUPI LITTLE STAR",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 10100.0,
+        "discount": 0.0,
+        "subtotal": 10100.0
+      },
+      {
+        "item_id_excel": "ITM-0246",
+        "item_name": "MILO MANGKOK 30 GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8100.0,
+        "discount": 0.0,
+        "subtotal": 8100.0
+      },
+      {
+        "item_id_excel": "ITM-0247",
+        "item_name": "SUSEMI SABUT SPON",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 16500.0
+      },
+      {
+        "item_id_excel": "ITM-0248",
+        "item_name": "SUN KARA KERUCUT 65 ML (1 KRT=36 PCS)",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 4900.0,
+        "discount": 0.0,
+        "subtotal": 14700.0
+      },
+      {
+        "item_id_excel": "ITM-0249",
+        "item_name": "NUTRISARI JERUK PERAS SAK",
+        "quantity": 2.0,
+        "unit": "LBR",
+        "unit_price": 13000.0,
+        "discount": 0.0,
+        "subtotal": 26000.0
+      },
+      {
+        "item_id_excel": "ITM-0250",
+        "item_name": "NUTRISARI SAK FLORIDA ORANGE",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 12500.0,
+        "discount": 0.0,
+        "subtotal": 12500.0
+      },
+      {
+        "item_id_excel": "ITM-0251",
+        "item_name": "CHOCOLATOS DRINK DARK SAK 28 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19500.0,
+        "discount": 0.0,
+        "subtotal": 19500.0
+      },
+      {
+        "item_id_excel": "ITM-0252",
+        "item_name": "CHOCOLATOS DRINK MATCHA SAK 26 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 19900.0,
+        "discount": 0.0,
+        "subtotal": 19900.0
+      },
+      {
+        "item_id_excel": "ITM-0253",
+        "item_name": "MILO SAK 22 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 18900.0,
+        "discount": 0.0,
+        "subtotal": 18900.0
+      },
+      {
+        "item_id_excel": "ITM-0254",
+        "item_name": "SUSEMI SABUT STAINLESS HANGER",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 1500.0,
+        "discount": 0.0,
+        "subtotal": 1500.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-039",
+    "invoice_number": "T2607130158",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-07-13 11:42",
+    "total_items": 23,
+    "total_amount": 1268300.0,
+    "payment_method": "CASH",
+    "cashier": "rika",
+    "source_image": "Image (93).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0255",
+        "item_name": "JARUM SUPER 12",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 23000.0,
+        "discount": 0.0,
+        "subtotal": 115000.0
+      },
+      {
+        "item_id_excel": "ITM-0256",
+        "item_name": "BHUMI KRETEK 12",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 9040.0,
+        "discount": 0.0,
+        "subtotal": 45200.0
+      },
+      {
+        "item_id_excel": "ITM-0257",
+        "item_name": "ZZY KRETEK",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 44500.0
+      },
+      {
+        "item_id_excel": "ITM-0258",
+        "item_name": "JARUM 76 APEL 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 14600.0,
+        "discount": 0.0,
+        "subtotal": 43800.0
+      },
+      {
+        "item_id_excel": "ITM-0259",
+        "item_name": "FORTUNE 1 LT REFIL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 255900.0,
+        "discount": 0.0,
+        "subtotal": 255900.0
+      },
+      {
+        "item_id_excel": "ITM-0260",
+        "item_name": "SANIA 1 LITER REFIL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 257100.0,
+        "discount": 0.0,
+        "subtotal": 257100.0
+      },
+      {
+        "item_id_excel": "ITM-0261",
+        "item_name": "GOOD TIME CHOCOCHIPS (RP 2000)",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 18700.0,
+        "discount": 0.0,
+        "subtotal": 37400.0
+      },
+      {
+        "item_id_excel": "ITM-0262",
+        "item_name": "GOOD TIME MINI BOX 18 GR",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 19200.0,
+        "discount": 0.0,
+        "subtotal": 19200.0
+      },
+      {
+        "item_id_excel": "ITM-0263",
+        "item_name": "GOOD TIME CHOCOCHIPS (RP 1000)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 9400.0,
+        "discount": 0.0,
+        "subtotal": 9400.0
+      },
+      {
+        "item_id_excel": "ITM-0264",
+        "item_name": "SIMAS PALMIA 200 GR",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 36800.0,
+        "discount": 0.0,
+        "subtotal": 36800.0
+      },
+      {
+        "item_id_excel": "ITM-0265",
+        "item_name": "BONCABE SAMBAL TABUR SAK (1 PK=2 LBR)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 18700.0,
+        "discount": 0.0,
+        "subtotal": 18700.0
+      },
+      {
+        "item_id_excel": "ITM-0266",
+        "item_name": "ROYCO CPR 8 GR JUAL RP 500",
+        "quantity": 1.0,
+        "unit": "LSN6",
+        "unit_price": 27900.0,
+        "discount": 0.0,
+        "subtotal": 27900.0
+      },
+      {
+        "item_id_excel": "ITM-0267",
+        "item_name": "EKONOMI 500 K KN/PT/LM/UG",
+        "quantity": 1.0,
+        "unit": "BD5",
+        "unit_price": 9200.0,
+        "discount": 0.0,
+        "subtotal": 9200.0
+      },
+      {
+        "item_id_excel": "ITM-0268",
+        "item_name": "SUNLIGHT CAIR 92 G RF (RP 2000)",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0269",
+        "item_name": "MAMA JERUK NIPIS 107 G RP 2000",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 5200.0,
+        "discount": 0.0,
+        "subtotal": 5200.0
+      },
+      {
+        "item_id_excel": "ITM-0270",
+        "item_name": "EKONOMI 350 K KN/PT/LM",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0271",
+        "item_name": "DESAKU KUNYIT BUBUK 5 GR",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 29300.0,
+        "discount": 0.0,
+        "subtotal": 29300.0
+      },
+      {
+        "item_id_excel": "ITM-0272",
+        "item_name": "ABC KECAP 62 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 9500.0,
+        "discount": 0.0,
+        "subtotal": 9500.0
+      },
+      {
+        "item_id_excel": "ITM-0273",
+        "item_name": "CLOSE UP EKONOMI 65 GR",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 20100.0,
+        "discount": 0.0,
+        "subtotal": 20100.0
+      },
+      {
+        "item_id_excel": "ITM-0274",
+        "item_name": "GOOD DAY CAPUCINO",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 61500.0
+      },
+      {
+        "item_id_excel": "ITM-0275",
+        "item_name": "INDOMIE BAWANG",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 27900.0,
+        "discount": 0.0,
+        "subtotal": 27900.0
+      },
+      {
+        "item_id_excel": "ITM-0276",
+        "item_name": "GOOD DAY MOCACINO (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR6",
+        "unit_price": 83300.0,
+        "discount": 0.0,
+        "subtotal": 83300.0
+      },
+      {
+        "item_id_excel": "ITM-0277",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 97800.0,
+        "discount": 0.0,
+        "subtotal": 97800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-040",
+    "invoice_number": "T2606300184",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-06-30 12:32",
+    "total_items": 26,
+    "total_amount": 1383000.0,
+    "payment_method": "CASH",
+    "cashier": "yulia",
+    "source_image": "Image (94).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0278",
+        "item_name": "RESTO 250 ML BTL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 294600.0,
+        "discount": 0.0,
+        "subtotal": 294600.0
+      },
+      {
+        "item_id_excel": "ITM-0279",
+        "item_name": "FITRI MINYAK GR 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 119100.0,
+        "discount": 0.0,
+        "subtotal": 119100.0
+      },
+      {
+        "item_id_excel": "ITM-0280",
+        "item_name": "SANIA 1 LITER REFIL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 257100.0,
+        "discount": 0.0,
+        "subtotal": 257100.0
+      },
+      {
+        "item_id_excel": "ITM-0281",
+        "item_name": "LARUTAN BADAK 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 20000.0,
+        "discount": 0.0,
+        "subtotal": 20000.0
+      },
+      {
+        "item_id_excel": "ITM-0282",
+        "item_name": "GOLDA LATTE 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 17800.0,
+        "discount": 0.0,
+        "subtotal": 17800.0
+      },
+      {
+        "item_id_excel": "ITM-0283",
+        "item_name": "SIMAS PALMIA 200 GR",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 18700.0,
+        "discount": 0.0,
+        "subtotal": 18700.0
+      },
+      {
+        "item_id_excel": "ITM-0284",
+        "item_name": "TESA TISSUE TRAVEL PACK TP-11 50'S",
+        "quantity": 1.0,
+        "unit": "BD5",
+        "unit_price": 8100.0,
+        "discount": 0.0,
+        "subtotal": 8100.0
+      },
+      {
+        "item_id_excel": "ITM-0285",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 49200.0,
+        "discount": 0.0,
+        "subtotal": 49200.0
+      },
+      {
+        "item_id_excel": "ITM-0286",
+        "item_name": "INDOCAFE KOPI MIX LBR",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 16300.0,
+        "discount": 0.0,
+        "subtotal": 48900.0
+      },
+      {
+        "item_id_excel": "ITM-0287",
+        "item_name": "GOOD DAY CARREBIAN (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 43200.0,
+        "discount": 0.0,
+        "subtotal": 43200.0
+      },
+      {
+        "item_id_excel": "ITM-0288",
+        "item_name": "TOP KOPI GULA AREN",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 50500.0,
+        "discount": 0.0,
+        "subtotal": 50500.0
+      },
+      {
+        "item_id_excel": "ITM-0289",
+        "item_name": "MAX TEA TARIK (1 BAL=5 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 22300.0,
+        "discount": 0.0,
+        "subtotal": 22300.0
+      },
+      {
+        "item_id_excel": "ITM-0290",
+        "item_name": "SAKURA MI GORENG",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 17100.0,
+        "discount": 0.0,
+        "subtotal": 17100.0
+      },
+      {
+        "item_id_excel": "ITM-0291",
+        "item_name": "KODOMO PASTA GIGI",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 15800.0,
+        "discount": 0.0,
+        "subtotal": 15800.0
+      },
+      {
+        "item_id_excel": "ITM-0292",
+        "item_name": "CIPTADENT EKO 75 GR (NETTO)",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 16700.0,
+        "discount": 0.0,
+        "subtotal": 16700.0
+      },
+      {
+        "item_id_excel": "ITM-0293",
+        "item_name": "MAKARIZO COND SHAMPO SAK",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 9400.0,
+        "discount": 0.0,
+        "subtotal": 18800.0
+      },
+      {
+        "item_id_excel": "ITM-0294",
+        "item_name": "PANTENE SAK CPR (1KRT=45PAK)",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 24800.0,
+        "discount": 0.0,
+        "subtotal": 24800.0
+      },
+      {
+        "item_id_excel": "ITM-0295",
+        "item_name": "MAMA LIME 58 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0296",
+        "item_name": "SEDAAP KECAP REFIL 250 G",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 21300.0,
+        "discount": 0.0,
+        "subtotal": 21300.0
+      },
+      {
+        "item_id_excel": "ITM-0297",
+        "item_name": "ABC KECAP 250 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 21200.0,
+        "discount": 0.0,
+        "subtotal": 21200.0
+      },
+      {
+        "item_id_excel": "ITM-0298",
+        "item_name": "ZZY KRETEK",
+        "quantity": 1.0,
+        "unit": "SLOP",
+        "unit_price": 87800.0,
+        "discount": 0.0,
+        "subtotal": 87800.0
+      },
+      {
+        "item_id_excel": "ITM-0299",
+        "item_name": "MAGNUM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26600.0,
+        "discount": 0.0,
+        "subtotal": 53200.0
+      },
+      {
+        "item_id_excel": "ITM-0300",
+        "item_name": "SAMPOERNA MILD MERAH 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 70800.0
+      },
+      {
+        "item_id_excel": "ITM-0301",
+        "item_name": "LANG KAYU PUTIH NO.4 15 ML",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 6300.0,
+        "discount": 0.0,
+        "subtotal": 18900.0
+      },
+      {
+        "item_id_excel": "ITM-0302",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 33000.0
+      },
+      {
+        "item_id_excel": "ITM-0303",
+        "item_name": "JARUM 76 APEL 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 14400.0,
+        "discount": 0.0,
+        "subtotal": 28800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-041",
+    "invoice_number": "T2605040186",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-04 12:29",
+    "total_items": 1,
+    "total_amount": 18800.0,
+    "payment_method": "CASH",
+    "cashier": "rika",
+    "source_image": "Image (95).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0304",
+        "item_name": "AIR CUP GELAS",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 18800.0,
+        "discount": 0.0,
+        "subtotal": 18800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-042",
+    "invoice_number": "T2605040184",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-04 12:28",
+    "total_items": 76,
+    "total_amount": 983700.0,
+    "payment_method": "CASH",
+    "cashier": "rika",
+    "source_image": "Image (96/97/98).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0305",
+        "item_name": "ABC TERASI SAK 3,8 GR (36X20 S)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 7100.0,
+        "discount": 0.0,
+        "subtotal": 7100.0
+      },
+      {
+        "item_id_excel": "ITM-0306",
+        "item_name": "MANISKU GULA PASIR SAK",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8100.0,
+        "discount": 0.0,
+        "subtotal": 8100.0
+      },
+      {
+        "item_id_excel": "ITM-0307",
+        "item_name": "LAURIER RELAX NIGHT SAK ISI 2(1LBR=12PC)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 23200.0,
+        "discount": 0.0,
+        "subtotal": 23200.0
+      },
+      {
+        "item_id_excel": "ITM-0308",
+        "item_name": "MIE GELAS SAK 26 G RP.1000",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8500.0,
+        "discount": 0.0,
+        "subtotal": 8500.0
+      },
+      {
+        "item_id_excel": "ITM-0309",
+        "item_name": "SAKURA MI SEBLAK",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 16700.0,
+        "discount": 0.0,
+        "subtotal": 16700.0
+      },
+      {
+        "item_id_excel": "ITM-0310",
+        "item_name": "SAKURA MI GORENG",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 17100.0,
+        "discount": 0.0,
+        "subtotal": 17100.0
+      },
+      {
+        "item_id_excel": "ITM-0311",
+        "item_name": "MIE INTERMI",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 12200.0,
+        "discount": 0.0,
+        "subtotal": 12200.0
+      },
+      {
+        "item_id_excel": "ITM-0312",
+        "item_name": "SASA 500 S (1PK=30PCS)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 13900.0,
+        "discount": 0.0,
+        "subtotal": 13900.0
+      },
+      {
+        "item_id_excel": "ITM-0313",
+        "item_name": "KOKO KRUNCH CHOCO RING SAK",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 17500.0,
+        "discount": 0.0,
+        "subtotal": 17500.0
+      },
+      {
+        "item_id_excel": "ITM-0314",
+        "item_name": "FRENCH FRIES JUAL RP 2000",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 18200.0,
+        "discount": 0.0,
+        "subtotal": 18200.0
+      },
+      {
+        "item_id_excel": "ITM-0315",
+        "item_name": "CHIKI BALLS 16 GR RP 2000",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16700.0,
+        "discount": 0.0,
+        "subtotal": 16700.0
+      },
+      {
+        "item_id_excel": "ITM-0316",
+        "item_name": "PROTEX MAXI WING SAK(1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0317",
+        "item_name": "PROTEX MAXI SAK PINK (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 4200.0,
+        "discount": 0.0,
+        "subtotal": 4200.0
+      },
+      {
+        "item_id_excel": "ITM-0318",
+        "item_name": "PROTEX COMFORT NIGHT SAK 35 CM",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0319",
+        "item_name": "BANGO KECAP K 77 G REFIL",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 2500.0,
+        "discount": 0.0,
+        "subtotal": 7500.0
+      },
+      {
+        "item_id_excel": "ITM-0320",
+        "item_name": "LILIN NAGA KECIL (PARAFIN)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0321",
+        "item_name": "LILIN SUPER NAGA JUMBO I...",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0322",
+        "item_name": "KRESEK DELTA 15 HITAM",
+        "quantity": 1.0,
+        "unit": "BKS",
+        "unit_price": 3400.0,
+        "discount": 0.0,
+        "subtotal": 3400.0
+      },
+      {
+        "item_id_excel": "ITM-0323",
+        "item_name": "LUWAK WHITE KOFFIE (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 15000.0,
+        "discount": 0.0,
+        "subtotal": 15000.0
+      },
+      {
+        "item_id_excel": "ITM-0324",
+        "item_name": "ABC SUSU (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16800.0,
+        "discount": 0.0,
+        "subtotal": 16800.0
+      },
+      {
+        "item_id_excel": "ITM-0325",
+        "item_name": "INDOCAFE KOPI MIX LBR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 15200.0,
+        "discount": 0.0,
+        "subtotal": 15200.0
+      },
+      {
+        "item_id_excel": "ITM-0326",
+        "item_name": "GOOD DAY FREZE",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 23200.0,
+        "discount": 0.0,
+        "subtotal": 23200.0
+      },
+      {
+        "item_id_excel": "ITM-0327",
+        "item_name": "GOOD DAY MOCACINO (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 14300.0,
+        "discount": 0.0,
+        "subtotal": 14300.0
+      },
+      {
+        "item_id_excel": "ITM-0328",
+        "item_name": "KOPI GADJAH SPECIAL MIX",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 14400.0,
+        "discount": 0.0,
+        "subtotal": 14400.0
+      },
+      {
+        "item_id_excel": "ITM-0329",
+        "item_name": "KAPAL API 30 LBR",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 43400.0,
+        "discount": 0.0,
+        "subtotal": 43400.0
+      },
+      {
+        "item_id_excel": "ITM-0330",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 49000.0,
+        "discount": 0.0,
+        "subtotal": 49000.0
+      },
+      {
+        "item_id_excel": "ITM-0331",
+        "item_name": "KOPI TUBRUK GADJAH",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 14400.0,
+        "discount": 0.0,
+        "subtotal": 14400.0
+      },
+      {
+        "item_id_excel": "ITM-0332",
+        "item_name": "GOOD DAY CAPUCINO",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 20500.0
+      },
+      {
+        "item_id_excel": "ITM-0333",
+        "item_name": "SWEETY FIT PANTS L SAK (NETTO)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0334",
+        "item_name": "SWEETY FIT PANTS XXL SAK (1LBR=6PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 15700.0,
+        "discount": 0.0,
+        "subtotal": 15700.0
+      },
+      {
+        "item_id_excel": "ITM-0335",
+        "item_name": "SWEETY FIT PANTS M SAK (NETTO)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0336",
+        "item_name": "SWEETY FIT PANTS S SAK (1LB=6 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 9200.0,
+        "discount": 0.0,
+        "subtotal": 9200.0
+      },
+      {
+        "item_id_excel": "ITM-0337",
+        "item_name": "SWEETY FIT PANTS XL SAK (NETTO)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 10800.0,
+        "discount": 0.0,
+        "subtotal": 10800.0
+      },
+      {
+        "item_id_excel": "ITM-0338",
+        "item_name": "TEH SOSRO CELUP 15'S",
+        "quantity": 2.0,
+        "unit": "BD5",
+        "unit_price": 14200.0,
+        "discount": 0.0,
+        "subtotal": 28400.0
+      },
+      {
+        "item_id_excel": "ITM-0339",
+        "item_name": "LADAKU SAK (1PK=6LSN)",
+        "quantity": 4.0,
+        "unit": "LSN",
+        "unit_price": 9900.0,
+        "discount": 0.0,
+        "subtotal": 39600.0
+      },
+      {
+        "item_id_excel": "ITM-0340",
+        "item_name": "INDOFOOD SAMBAL 140ML PDS/EXT.PDS",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 18400.0,
+        "discount": 0.0,
+        "subtotal": 18400.0
+      },
+      {
+        "item_id_excel": "ITM-0341",
+        "item_name": "INDOFOOD KECAP MEJA",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 21300.0,
+        "discount": 0.0,
+        "subtotal": 21300.0
+      },
+      {
+        "item_id_excel": "ITM-0342",
+        "item_name": "DIXI CUKA 100 ML",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 10800.0,
+        "discount": 0.0,
+        "subtotal": 10800.0
+      },
+      {
+        "item_id_excel": "ITM-0343",
+        "item_name": "INDOFOOD RACIK SAYUR LODEH (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16600.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0344",
+        "item_name": "INDOFOOD RACIK TEMPE (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16600.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0345",
+        "item_name": "INDOFOOD RACIK AYAM GR (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16600.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0346",
+        "item_name": "INDOFOOD RACIK SAYUR SOP (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16600.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0347",
+        "item_name": "SEDAP KECAP SPESIAL 77 G NETTO",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 4000.0
+      },
+      {
+        "item_id_excel": "ITM-0348",
+        "item_name": "ABC KECAP 62 G REFIL",
+        "quantity": 4.0,
+        "unit": "PCS",
+        "unit_price": 1700.0,
+        "discount": 0.0,
+        "subtotal": 6800.0
+      },
+      {
+        "item_id_excel": "ITM-0349",
+        "item_name": "ABC KECAP SAK 18 G (RP.500)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 4900.0,
+        "discount": 0.0,
+        "subtotal": 4900.0
+      },
+      {
+        "item_id_excel": "ITM-0350",
+        "item_name": "ABC KECAP MEJA 135 ML",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 20500.0
+      },
+      {
+        "item_id_excel": "ITM-0351",
+        "item_name": "TEH POCI KUNING KECIL",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 30700.0,
+        "discount": 0.0,
+        "subtotal": 30700.0
+      },
+      {
+        "item_id_excel": "ITM-0352",
+        "item_name": "PROCLIN PEMUTIH SAK",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0353",
+        "item_name": "BAYGON JUMBO DBD",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 11300.0,
+        "discount": 0.0,
+        "subtotal": 11300.0
+      },
+      {
+        "item_id_excel": "ITM-0354",
+        "item_name": "TEH SOSRO CELUP SAK 4 S(1LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8100.0,
+        "discount": 0.0,
+        "subtotal": 8100.0
+      },
+      {
+        "item_id_excel": "ITM-0355",
+        "item_name": "ROYCO CPR 8 GR JUAL RP 500",
+        "quantity": 3.0,
+        "unit": "LSN",
+        "unit_price": 4700.0,
+        "discount": 0.0,
+        "subtotal": 14100.0
+      },
+      {
+        "item_id_excel": "ITM-0356",
+        "item_name": "DAIA PK 46 GR BG/SFTN/PT(1LB=6PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0357",
+        "item_name": "KLIN LIQUID SAK 20 ML RP 500",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 9800.0,
+        "discount": 0.0,
+        "subtotal": 9800.0
+      },
+      {
+        "item_id_excel": "ITM-0358",
+        "item_name": "EKONOMI 350 K KN/PT/LM",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0359",
+        "item_name": "SUNLIGHT CAIR 92 G RF (RP 2000)",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 9500.0,
+        "discount": 0.0,
+        "subtotal": 9500.0
+      },
+      {
+        "item_id_excel": "ITM-0360",
+        "item_name": "MAMA LEMON 58 ML REFIL",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 3000.0,
+        "discount": 0.0,
+        "subtotal": 3000.0
+      },
+      {
+        "item_id_excel": "ITM-0361",
+        "item_name": "MAMA LIME 58 ML REFIL",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 3000.0,
+        "discount": 0.0,
+        "subtotal": 3000.0
+      },
+      {
+        "item_id_excel": "ITM-0362",
+        "item_name": "KLIN ROYALE PARFUME SAK 15 ML RP 500",
+        "quantity": 2.0,
+        "unit": "LSN",
+        "unit_price": 4800.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0363",
+        "item_name": "POTABEE SAK 15 GR (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16200.0,
+        "discount": 0.0,
+        "subtotal": 16200.0
+      },
+      {
+        "item_id_excel": "ITM-0364",
+        "item_name": "CIPTADENT EKO 75 GR (NETTO)",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 8700.0,
+        "discount": 0.0,
+        "subtotal": 8700.0
+      },
+      {
+        "item_id_excel": "ITM-0365",
+        "item_name": "REJOICE RICH SAK (1KRT=45 PAK)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0366",
+        "item_name": "ZINC SHAMPO SAK",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 5200.0,
+        "discount": 0.0,
+        "subtotal": 5200.0
+      },
+      {
+        "item_id_excel": "ITM-0367",
+        "item_name": "PANTENE SAK AK 10 GR(1 KRT=45 PAK)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      },
+      {
+        "item_id_excel": "ITM-0368",
+        "item_name": "LIFEBUOY SABUN BATANG 60 GR",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0369",
+        "item_name": "LUX BATANG 70 GR",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 11900.0,
+        "discount": 0.0,
+        "subtotal": 11900.0
+      },
+      {
+        "item_id_excel": "ITM-0370",
+        "item_name": "POSH DEO LOTION SAK 11 GR",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 16800.0,
+        "discount": 0.0,
+        "subtotal": 16800.0
+      },
+      {
+        "item_id_excel": "ITM-0371",
+        "item_name": "RAPIKA SAK",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 5200.0,
+        "discount": 0.0,
+        "subtotal": 5200.0
+      },
+      {
+        "item_id_excel": "ITM-0372",
+        "item_name": "SOFFEL SAK 10 ML CAMPUR",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 5500.0,
+        "discount": 0.0,
+        "subtotal": 5500.0
+      },
+      {
+        "item_id_excel": "ITM-0373",
+        "item_name": "AUTAN CPR SAK",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0374",
+        "item_name": "BENDERA SAK PUTIH(1PK=6PCS)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 7900.0,
+        "discount": 0.0,
+        "subtotal": 7900.0
+      },
+      {
+        "item_id_excel": "ITM-0375",
+        "item_name": "INDOMILK SAK COKLAT",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 7500.0,
+        "discount": 0.0,
+        "subtotal": 7500.0
+      },
+      {
+        "item_id_excel": "ITM-0376",
+        "item_name": "INDOMILK SAK PUTIH",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 7500.0,
+        "discount": 0.0,
+        "subtotal": 7500.0
+      },
+      {
+        "item_id_excel": "ITM-0377",
+        "item_name": "BENDERA SAK COKLAT(1PK=6PCS)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 7900.0,
+        "discount": 0.0,
+        "subtotal": 7900.0
+      },
+      {
+        "item_id_excel": "ITM-0378",
+        "item_name": "GIV SABUN CAIR 60 ML RF",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0379",
+        "item_name": "NUVO SABUN CAIR 60 ML RF",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 6700.0,
+        "discount": 0.0,
+        "subtotal": 6700.0
+      },
+      {
+        "item_id_excel": "ITM-0380",
+        "item_name": "HEAD SHOULDERS SAK (1 KRT=45 PAK)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8600.0,
+        "discount": 0.0,
+        "subtotal": 8600.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-043",
+    "invoice_number": "POS:2106-0025",
+    "supplier_name": "LOTTE Grosir",
+    "transaction_date": "2026-05-01 14:54",
+    "total_items": 19,
+    "total_amount": 356680.0,
+    "payment_method": "CASH",
+    "cashier": "DIETAN SUHENDRA",
+    "source_image": "Image (99).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0381",
+        "item_name": "PAYUNG TEPUNG TERIGU 5KG",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 38900.0,
+        "discount": 0.0,
+        "subtotal": 38900.0
+      },
+      {
+        "item_id_excel": "ITM-0382",
+        "item_name": "GOLDA COFFEE LATE 311 200 ML",
+        "quantity": 12.0,
+        "unit": "BTL",
+        "unit_price": 3250.0,
+        "discount": 0.0,
+        "subtotal": 36000.0
+      },
+      {
+        "item_id_excel": "ITM-0383",
+        "item_name": "MAKARIZO HB 170ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 28500.0,
+        "discount": 0.0,
+        "subtotal": 28500.0
+      },
+      {
+        "item_id_excel": "ITM-0384",
+        "item_name": "FOX FRUITTY MINT BAG 90GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7800.0,
+        "discount": 0.0,
+        "subtotal": 7800.0
+      },
+      {
+        "item_id_excel": "ITM-0385",
+        "item_name": "GARAM MEJA MURNI 500G",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8400.0,
+        "discount": 0.0,
+        "subtotal": 8400.0
+      },
+      {
+        "item_id_excel": "ITM-0386",
+        "item_name": "INDOFOOD KECAP MANIS 275 ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 16500.0
+      },
+      {
+        "item_id_excel": "ITM-0387",
+        "item_name": "INDOFOOD SAUS TOMAT 275 ML E",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 11400.0,
+        "discount": 0.0,
+        "subtotal": 11400.0
+      },
+      {
+        "item_id_excel": "ITM-0388",
+        "item_name": "SERBAGUNA 200GR",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 19200.0
+      },
+      {
+        "item_id_excel": "ITM-0389",
+        "item_name": "SYSTEMA ACTIVE CLEAN PCS EA",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 27500.0,
+        "discount": 0.0,
+        "subtotal": 27500.0
+      },
+      {
+        "item_id_excel": "ITM-0390",
+        "item_name": "MSG 250 G",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13800.0,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      },
+      {
+        "item_id_excel": "ITM-0391",
+        "item_name": "KANZLER CHICKEN NUGGET CRISP",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 43500.0,
+        "discount": 0.0,
+        "subtotal": 43500.0
+      },
+      {
+        "item_id_excel": "ITM-0392",
+        "item_name": "AYAM HITAM 180G",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 12500.0,
+        "discount": 0.0,
+        "subtotal": 12500.0
+      },
+      {
+        "item_id_excel": "ITM-0393",
+        "item_name": "BUMBU NASI GORENG PDS",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 2300.0,
+        "discount": 0.0,
+        "subtotal": 6900.0
+      },
+      {
+        "item_id_excel": "ITM-0394",
+        "item_name": "MASTER POTATO CRIPS ORI 85g",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 15500.0,
+        "discount": 0.0,
+        "subtotal": 15500.0
+      },
+      {
+        "item_id_excel": "ITM-0395",
+        "item_name": "WALLS FEAST POP 64ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 10900.0,
+        "discount": 0.0,
+        "subtotal": 10900.0
+      },
+      {
+        "item_id_excel": "ITM-0396",
+        "item_name": "CORN OREO 110ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 14500.0,
+        "discount": 0.0,
+        "subtotal": 14500.0
+      },
+      {
+        "item_id_excel": "ITM-0397",
+        "item_name": "COOKIES COKLAT 108ml",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0398",
+        "item_name": "TEH BOTOL 350ML",
+        "quantity": 12.0,
+        "unit": "BTL",
+        "unit_price": 3290.0,
+        "discount": 0.0,
+        "subtotal": 38280.0
+      },
+      {
+        "item_id_excel": "ITM-0399",
+        "item_name": "MINERAL 330ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 1600.0,
+        "discount": 0.0,
+        "subtotal": 1600.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-044",
+    "invoice_number": "T2606040234",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-06-04 13:45",
+    "total_items": 31,
+    "total_amount": 937150.0,
+    "payment_method": "CASH",
+    "cashier": "rika",
+    "source_image": "Image (100/101).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0400",
+        "item_name": "GARAM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      },
+      {
+        "item_id_excel": "ITM-0401",
+        "item_name": "JARUM SUPER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 23000.0,
+        "discount": 0.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0402",
+        "item_name": "MAGNUM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26600.0,
+        "discount": 0.0,
+        "subtotal": 53200.0
+      },
+      {
+        "item_id_excel": "ITM-0403",
+        "item_name": "ABC SUSU (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 49300.0,
+        "discount": 0.0,
+        "subtotal": 49300.0
+      },
+      {
+        "item_id_excel": "ITM-0404",
+        "item_name": "GOOD DAY MOCACINO (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 42000.0,
+        "discount": 0.0,
+        "subtotal": 42000.0
+      },
+      {
+        "item_id_excel": "ITM-0405",
+        "item_name": "LARUTAN BADAK 200 ML BOTOL",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 39300.0,
+        "discount": 0.0,
+        "subtotal": 39300.0
+      },
+      {
+        "item_id_excel": "ITM-0406",
+        "item_name": "ROSINA GULA 500 GR",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 62500.0,
+        "discount": 0.0,
+        "subtotal": 62500.0
+      },
+      {
+        "item_id_excel": "ITM-0407",
+        "item_name": "DANCOW INSTAN SAK (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 35700.0,
+        "discount": 0.0,
+        "subtotal": 35700.0
+      },
+      {
+        "item_id_excel": "ITM-0408",
+        "item_name": "ROYCO CPR 8 GR JUAL RP 500",
+        "quantity": 1.0,
+        "unit": "LSN6",
+        "unit_price": 27900.0,
+        "discount": 0.0,
+        "subtotal": 27900.0
+      },
+      {
+        "item_id_excel": "ITM-0409",
+        "item_name": "SASA 500 S (1PK=30PCS)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 13900.0,
+        "discount": 0.0,
+        "subtotal": 13900.0
+      },
+      {
+        "item_id_excel": "ITM-0410",
+        "item_name": "ABC KECAP 62 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 9500.0,
+        "discount": 0.0,
+        "subtotal": 9500.0
+      },
+      {
+        "item_id_excel": "ITM-0411",
+        "item_name": "SINTI SAMBAL PECEL 100 GR",
+        "quantity": 1.0,
+        "unit": "PCS12",
+        "unit_price": 60300.0,
+        "discount": 0.0,
+        "subtotal": 60300.0
+      },
+      {
+        "item_id_excel": "ITM-0412",
+        "item_name": "SASA 1/4 KG (250 GR)",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 36500.0,
+        "discount": 0.0,
+        "subtotal": 36500.0
+      },
+      {
+        "item_id_excel": "ITM-0413",
+        "item_name": "GULA SERIBU BINTANG 220 GR",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 29100.0,
+        "discount": 0.0,
+        "subtotal": 29100.0
+      },
+      {
+        "item_id_excel": "ITM-0414",
+        "item_name": "POCKY BOX 12 GR JUAL RP 2000",
+        "quantity": 2.0,
+        "unit": "BOX",
+        "unit_price": 20200.0,
+        "discount": 0.0,
+        "subtotal": 40400.0
+      },
+      {
+        "item_id_excel": "ITM-0415",
+        "item_name": "NUTRISARI JERUK PERAS SAK",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 50800.0,
+        "discount": 0.0,
+        "subtotal": 50800.0
+      },
+      {
+        "item_id_excel": "ITM-0416",
+        "item_name": "PROTEX NATURAL NIGHT WING SAK 30 CM",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 7600.0,
+        "discount": 0.0,
+        "subtotal": 7600.0
+      },
+      {
+        "item_id_excel": "ITM-0417",
+        "item_name": "PROTEX MAXI WING SAK(1LB=10PCS)",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 4700.0,
+        "discount": 0.0,
+        "subtotal": 14100.0
+      },
+      {
+        "item_id_excel": "ITM-0418",
+        "item_name": "SOFTEX DAUN SIRIH WING SAK 23 CM",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 5200.0,
+        "discount": 0.0,
+        "subtotal": 5200.0
+      },
+      {
+        "item_id_excel": "ITM-0419",
+        "item_name": "LAURIER SP MAXI SAK PINK (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 18300.0,
+        "discount": 0.0,
+        "subtotal": 18300.0
+      },
+      {
+        "item_id_excel": "ITM-0420",
+        "item_name": "MAMA JERUK NIPIS 690 G",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 25300.0,
+        "discount": 0.0,
+        "subtotal": 25300.0
+      },
+      {
+        "item_id_excel": "ITM-0421",
+        "item_name": "MAMA LEMON 690 G",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 25300.0,
+        "discount": 0.0,
+        "subtotal": 25300.0
+      },
+      {
+        "item_id_excel": "ITM-0422",
+        "item_name": "KLIN LIQUID SAK 20 ML RP 500",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 28500.0,
+        "discount": 0.0,
+        "subtotal": 28500.0
+      },
+      {
+        "item_id_excel": "ITM-0423",
+        "item_name": "KLIN ROYALE PARFUME SAK 15 ML RP 500",
+        "quantity": 2.0,
+        "unit": "BAL",
+        "unit_price": 18300.0,
+        "discount": 0.0,
+        "subtotal": 36600.0
+      },
+      {
+        "item_id_excel": "ITM-0424",
+        "item_name": "SUNLIGHT CAIR 92 G RF (RP 2000)",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 9300.0,
+        "discount": 0.0,
+        "subtotal": 9300.0
+      },
+      {
+        "item_id_excel": "ITM-0425",
+        "item_name": "KRESEK APEL 26 HITAM",
+        "quantity": 2.0,
+        "unit": "BKS",
+        "unit_price": 14200.0,
+        "discount": 0.0,
+        "subtotal": 28400.0
+      },
+      {
+        "item_id_excel": "ITM-0426",
+        "item_name": "KRESEK DELTA 15 HITAM",
+        "quantity": 8.0,
+        "unit": "BKS",
+        "unit_price": 3400.0,
+        "discount": 0.0,
+        "subtotal": 27200.0
+      },
+      {
+        "item_id_excel": "ITM-0427",
+        "item_name": "SHINZUI CAIR RF 85 ML RP 5000",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 12900.0,
+        "discount": 0.0,
+        "subtotal": 12900.0
+      },
+      {
+        "item_id_excel": "ITM-0428",
+        "item_name": "MAMA LIME 105 G RF",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 9700.0,
+        "discount": 0.0,
+        "subtotal": 9700.0
+      },
+      {
+        "item_id_excel": "ITM-0429",
+        "item_name": "REJOICE CONDITIONER SAK (1 KRT=42 PAK)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0430",
+        "item_name": "NUVO SABUN BATANG (NETTO)",
+        "quantity": 15.0,
+        "unit": "PCS",
+        "unit_price": 2050.0,
+        "discount": 0.0,
+        "subtotal": 30750.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-045",
+    "invoice_number": "T2607260212",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-07-26 12:51",
+    "total_items": 36,
+    "total_amount": 1297220.0,
+    "payment_method": "CASH",
+    "cashier": "indri",
+    "source_image": "Image (102/103).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0431",
+        "item_name": "BHUMI KRETEK 12",
+        "quantity": 1.0,
+        "unit": "SLOP",
+        "unit_price": 89200.0,
+        "discount": 0.0,
+        "subtotal": 89200.0
+      },
+      {
+        "item_id_excel": "ITM-0432",
+        "item_name": "JAZY MILD 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 21800.0,
+        "discount": 0.0,
+        "subtotal": 43600.0
+      },
+      {
+        "item_id_excel": "ITM-0433",
+        "item_name": "JAZY BOLD 20",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 27200.0,
+        "discount": 0.0,
+        "subtotal": 54400.0
+      },
+      {
+        "item_id_excel": "ITM-0434",
+        "item_name": "MAGNUM FILTER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26600.0,
+        "discount": 0.0,
+        "subtotal": 53200.0
+      },
+      {
+        "item_id_excel": "ITM-0435",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 33000.0
+      },
+      {
+        "item_id_excel": "ITM-0436",
+        "item_name": "JARUM 76 APEL 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 14600.0,
+        "discount": 0.0,
+        "subtotal": 29200.0
+      },
+      {
+        "item_id_excel": "ITM-0437",
+        "item_name": "EXTRA JOSS (1BX=5PCS)",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 14100.0,
+        "discount": 0.0,
+        "subtotal": 14100.0
+      },
+      {
+        "item_id_excel": "ITM-0438",
+        "item_name": "KUKU BIMA RASA ANGGUR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 6400.0,
+        "discount": 0.0,
+        "subtotal": 6400.0
+      },
+      {
+        "item_id_excel": "ITM-0439",
+        "item_name": "CIPTADENT EKO 75 GR (NETTO)",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 32800.0,
+        "discount": 0.0,
+        "subtotal": 32800.0
+      },
+      {
+        "item_id_excel": "ITM-0440",
+        "item_name": "NUVO SABUN BATANG (NETTO)",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 12600.0,
+        "discount": 0.0,
+        "subtotal": 12600.0
+      },
+      {
+        "item_id_excel": "ITM-0441",
+        "item_name": "NUVO SABUN CAIR 60 G RF",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0442",
+        "item_name": "GIV SABUN CAIR 60 ML RF",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0443",
+        "item_name": "INDOCAFE KOPI MIX LBR",
+        "quantity": 6.0,
+        "unit": "LBR",
+        "unit_price": 16120.0,
+        "discount": 0.0,
+        "subtotal": 96720.0
+      },
+      {
+        "item_id_excel": "ITM-0444",
+        "item_name": "TEA JUS SAK",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 18300.0,
+        "discount": 0.0,
+        "subtotal": 18300.0
+      },
+      {
+        "item_id_excel": "ITM-0445",
+        "item_name": "ROMA SUPERSTAR BOX (1 BOX=24+2 PCS)",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 20700.0,
+        "discount": 0.0,
+        "subtotal": 20700.0
+      },
+      {
+        "item_id_excel": "ITM-0446",
+        "item_name": "GOOD TIME CHOCOCHIPS (RP 1000)",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 9400.0,
+        "discount": 0.0,
+        "subtotal": 18800.0
+      },
+      {
+        "item_id_excel": "ITM-0447",
+        "item_name": "ABC SAOS TOMAT MEJA 140 ML",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 23600.0,
+        "discount": 0.0,
+        "subtotal": 23600.0
+      },
+      {
+        "item_id_excel": "ITM-0448",
+        "item_name": "ABC SAMBAL MEJA 135 ML",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 18200.0,
+        "discount": 0.0,
+        "subtotal": 18200.0
+      },
+      {
+        "item_id_excel": "ITM-0449",
+        "item_name": "POSH DEO LOTION SAK 11 GR",
+        "quantity": 2.0,
+        "unit": "LSN",
+        "unit_price": 16800.0,
+        "discount": 0.0,
+        "subtotal": 33600.0
+      },
+      {
+        "item_id_excel": "ITM-0450",
+        "item_name": "NIVEA DEO LOTION SACHET 9 ML",
+        "quantity": 2.0,
+        "unit": "PCS12",
+        "unit_price": 15000.0,
+        "discount": 0.0,
+        "subtotal": 30000.0
+      },
+      {
+        "item_id_excel": "ITM-0451",
+        "item_name": "GO RIO RIO (RP 500)",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 27100.0,
+        "discount": 0.0,
+        "subtotal": 27100.0
+      },
+      {
+        "item_id_excel": "ITM-0452",
+        "item_name": "ROMA MALKIST ABON SAK 21 GR (RP.1000)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0453",
+        "item_name": "ROMA MALKIST SAK 21 GR (RP.1000)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0454",
+        "item_name": "ROMA MALKIST KJ MANIS SAK 18 GR",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 25800.0,
+        "discount": 0.0,
+        "subtotal": 25800.0
+      },
+      {
+        "item_id_excel": "ITM-0455",
+        "item_name": "ROMA MALKIST KOPYOR 25 GR (1 PAK=10 PC)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0456",
+        "item_name": "LUWAK WHITE KOFFIE (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 44100.0,
+        "discount": 0.0,
+        "subtotal": 44100.0
+      },
+      {
+        "item_id_excel": "ITM-0457",
+        "item_name": "SIMBA CHOCO CHIPS SAK 6 GR (RP 500)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 13400.0,
+        "discount": 0.0,
+        "subtotal": 13400.0
+      },
+      {
+        "item_id_excel": "ITM-0458",
+        "item_name": "TOP KOPI GULA AREN",
+        "quantity": 1.0,
+        "unit": "LBR6",
+        "unit_price": 100300.0,
+        "discount": 0.0,
+        "subtotal": 100300.0
+      },
+      {
+        "item_id_excel": "ITM-0459",
+        "item_name": "KOPI TUBRUK GADJAH",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 42300.0,
+        "discount": 0.0,
+        "subtotal": 42300.0
+      },
+      {
+        "item_id_excel": "ITM-0460",
+        "item_name": "GOOD DAY CAPUCINO",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 61500.0
+      },
+      {
+        "item_id_excel": "ITM-0461",
+        "item_name": "TORABIKA CREAMY LATTE (1LBR=10PC)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 47900.0,
+        "discount": 0.0,
+        "subtotal": 47900.0
+      },
+      {
+        "item_id_excel": "ITM-0462",
+        "item_name": "REJOICE RICH SAK (1KRT=45 PAK)",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 24800.0,
+        "discount": 0.0,
+        "subtotal": 24800.0
+      },
+      {
+        "item_id_excel": "ITM-0463",
+        "item_name": "PANTENE SAK CPR (1KRT=45PAK)",
+        "quantity": 1.0,
+        "unit": "PAK3",
+        "unit_price": 24800.0,
+        "discount": 0.0,
+        "subtotal": 24800.0
+      },
+      {
+        "item_id_excel": "ITM-0464",
+        "item_name": "MAX TEA TARIK (1 BAL=5 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 22300.0,
+        "discount": 0.0,
+        "subtotal": 22300.0
+      },
+      {
+        "item_id_excel": "ITM-0465",
+        "item_name": "ABC SUSU (1LB=10PCS)",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 98900.0,
+        "discount": 0.0,
+        "subtotal": 98900.0
+      },
+      {
+        "item_id_excel": "ITM-0466",
+        "item_name": "GOOD DAY MOCACINO (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR6",
+        "unit_price": 83300.0,
+        "discount": 0.0,
+        "subtotal": 83300.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-046",
+    "invoice_number": "T2605230228",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-05-23",
+    "total_items": 45,
+    "total_amount": 1412100.0,
+    "payment_method": "CASH",
+    "cashier": "dinda",
+    "source_image": "Image (104/105).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0467",
+        "item_name": "JARUM COKLAT 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 33000.0
+      },
+      {
+        "item_id_excel": "ITM-0468",
+        "item_name": "SAMPOERNA MILD MERAH 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 70800.0
+      },
+      {
+        "item_id_excel": "ITM-0469",
+        "item_name": "JANAKA 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 9900.0,
+        "discount": 0.0,
+        "subtotal": 19800.0
+      },
+      {
+        "item_id_excel": "ITM-0470",
+        "item_name": "ZZY KRETEK",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 8700.0,
+        "discount": 0.0,
+        "subtotal": 17400.0
+      },
+      {
+        "item_id_excel": "ITM-0471",
+        "item_name": "CLEO WATER CUP 150 ML (1 KRT=36 PCS)",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 155900.0,
+        "discount": 0.0,
+        "subtotal": 155900.0
+      },
+      {
+        "item_id_excel": "ITM-0472",
+        "item_name": "AQUA BTL",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 21000.0,
+        "discount": 0.0,
+        "subtotal": 21000.0
+      },
+      {
+        "item_id_excel": "ITM-0473",
+        "item_name": "ADEM SARI LBR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 50700.0,
+        "discount": 0.0,
+        "subtotal": 50700.0
+      },
+      {
+        "item_id_excel": "ITM-0474",
+        "item_name": "CHIKI BALLS 16 GR RP 2000",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 49200.0,
+        "discount": 0.0,
+        "subtotal": 49200.0
+      },
+      {
+        "item_id_excel": "ITM-0475",
+        "item_name": "FRENCH FRIES JUAL RP 2000",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 18200.0,
+        "discount": 0.0,
+        "subtotal": 18200.0
+      },
+      {
+        "item_id_excel": "ITM-0476",
+        "item_name": "MAKARENA SAK 20 GR",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 16500.0
+      },
+      {
+        "item_id_excel": "ITM-0477",
+        "item_name": "POTABEE SAK 15 GR (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16200.0,
+        "discount": 0.0,
+        "subtotal": 16200.0
+      },
+      {
+        "item_id_excel": "ITM-0478",
+        "item_name": "OKEY SNACK RING SAK",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0479",
+        "item_name": "OKEY POPCORN 20 GR (1 LBR=10 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 49200.0,
+        "discount": 0.0,
+        "subtotal": 49200.0
+      },
+      {
+        "item_id_excel": "ITM-0480",
+        "item_name": "DK PILUS SAK (1 PK=20PCS)",
+        "quantity": 1.0,
+        "unit": "PAK",
+        "unit_price": 8000.0,
+        "discount": 0.0,
+        "subtotal": 8000.0
+      },
+      {
+        "item_id_excel": "ITM-0481",
+        "item_name": "MITU TISU PAS 50'S",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 24200.0,
+        "discount": 0.0,
+        "subtotal": 24200.0
+      },
+      {
+        "item_id_excel": "ITM-0482",
+        "item_name": "KLIN SOFTERGENT K 400 GR (1LBR=6PCS)",
+        "quantity": 1.0,
+        "unit": "LBR6",
+        "unit_price": 28700.0,
+        "discount": 0.0,
+        "subtotal": 28700.0
+      },
+      {
+        "item_id_excel": "ITM-0483",
+        "item_name": "MITU TISU BABY REGULER REFILL 50'S",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 10200.0,
+        "discount": 0.0,
+        "subtotal": 10200.0
+      },
+      {
+        "item_id_excel": "ITM-0484",
+        "item_name": "DOWNY PARFUM SAK 10 ML (RP 1000)",
+        "quantity": 5.0,
+        "unit": "LSN",
+        "unit_price": 11800.0,
+        "discount": 0.0,
+        "subtotal": 59000.0
+      },
+      {
+        "item_id_excel": "ITM-0485",
+        "item_name": "LE MINERALE BOTOL",
+        "quantity": 1.0,
+        "unit": "KRT",
+        "unit_price": 29000.0,
+        "discount": 0.0,
+        "subtotal": 29000.0
+      },
+      {
+        "item_id_excel": "ITM-0486",
+        "item_name": "TEA JUS SAK",
+        "quantity": 1.0,
+        "unit": "BAL",
+        "unit_price": 18300.0,
+        "discount": 0.0,
+        "subtotal": 18300.0
+      },
+      {
+        "item_id_excel": "ITM-0487",
+        "item_name": "TEA JUS SAK",
+        "quantity": 1.0,
+        "unit": "BD5",
+        "unit_price": 15500.0,
+        "discount": 0.0,
+        "subtotal": 15500.0
+      },
+      {
+        "item_id_excel": "ITM-0488",
+        "item_name": "KWANG RE-BO SAK (1PK=20PCS)",
+        "quantity": 2.0,
+        "unit": "PAK",
+        "unit_price": 16900.0,
+        "discount": 0.0,
+        "subtotal": 33800.0
+      },
+      {
+        "item_id_excel": "ITM-0489",
+        "item_name": "CERELAC SAK BM/KH(1LB=8PCS)",
+        "quantity": 2.0,
+        "unit": "LBR",
+        "unit_price": 13600.0,
+        "discount": 0.0,
+        "subtotal": 27200.0
+      },
+      {
+        "item_id_excel": "ITM-0490",
+        "item_name": "PROMINA SAK 20 GR CPR (1LB=6PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 12300.0,
+        "discount": 0.0,
+        "subtotal": 12300.0
+      },
+      {
+        "item_id_excel": "ITM-0491",
+        "item_name": "LUWAK WHITE KOFFIE (1 KRT=12 LBR)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 44100.0,
+        "discount": 0.0,
+        "subtotal": 44100.0
+      },
+      {
+        "item_id_excel": "ITM-0492",
+        "item_name": "TORABIKA CREAMY LATTE (1LBR=10PC)",
+        "quantity": 1.0,
+        "unit": "LBR3",
+        "unit_price": 47900.0,
+        "discount": 0.0,
+        "subtotal": 47900.0
+      },
+      {
+        "item_id_excel": "ITM-0493",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 49200.0,
+        "discount": 0.0,
+        "subtotal": 49200.0
+      },
+      {
+        "item_id_excel": "ITM-0494",
+        "item_name": "GOOD DAY CAPUCINO",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 20500.0,
+        "discount": 0.0,
+        "subtotal": 61500.0
+      },
+      {
+        "item_id_excel": "ITM-0495",
+        "item_name": "SEGAR DINGIN SAK",
+        "quantity": 3.0,
+        "unit": "LBR",
+        "unit_price": 8500.0,
+        "discount": 0.0,
+        "subtotal": 25500.0
+      },
+      {
+        "item_id_excel": "ITM-0496",
+        "item_name": "PROCHIZ GOLD SLICE 2 (1LBR=8 PCS)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 14300.0,
+        "discount": 0.0,
+        "subtotal": 14300.0
+      },
+      {
+        "item_id_excel": "ITM-0497",
+        "item_name": "BENDERA SAK PUTIH(1PK=6PCS)",
+        "quantity": 3.0,
+        "unit": "PAK",
+        "unit_price": 7900.0,
+        "discount": 0.0,
+        "subtotal": 23700.0
+      },
+      {
+        "item_id_excel": "ITM-0498",
+        "item_name": "SEDAP KECAP REFIL 250 G",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 21300.0,
+        "discount": 0.0,
+        "subtotal": 21300.0
+      },
+      {
+        "item_id_excel": "ITM-0499",
+        "item_name": "ABC KECAP 250 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD3",
+        "unit_price": 21200.0,
+        "discount": 0.0,
+        "subtotal": 21200.0
+      },
+      {
+        "item_id_excel": "ITM-0500",
+        "item_name": "BANGO KECAP 77 G REFIL",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 14900.0,
+        "discount": 0.0,
+        "subtotal": 14900.0
+      },
+      {
+        "item_id_excel": "ITM-0501",
+        "item_name": "NICE TISSUE KECIL 500 PLY (MP-12)",
+        "quantity": 1.0,
+        "unit": "PCS3",
+        "unit_price": 19900.0,
+        "discount": 0.0,
+        "subtotal": 19900.0
+      },
+      {
+        "item_id_excel": "ITM-0502",
+        "item_name": "INDOMIE KOCOK BANDUNG",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 29500.0,
+        "discount": 0.0,
+        "subtotal": 29500.0
+      },
+      {
+        "item_id_excel": "ITM-0503",
+        "item_name": "INDOMIE GORENG RENDANG",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 29500.0,
+        "discount": 0.0,
+        "subtotal": 29500.0
+      },
+      {
+        "item_id_excel": "ITM-0504",
+        "item_name": "INDOMIE SOTO",
+        "quantity": 1.0,
+        "unit": "BD10",
+        "unit_price": 28000.0,
+        "discount": 0.0,
+        "subtotal": 28000.0
+      },
+      {
+        "item_id_excel": "ITM-0505",
+        "item_name": "INDOMIE GORENG ACEH",
+        "quantity": 1.0,
+        "unit": "PCS10",
+        "unit_price": 29500.0,
+        "discount": 0.0,
+        "subtotal": 29500.0
+      },
+      {
+        "item_id_excel": "ITM-0506",
+        "item_name": "INDOFOOD BUMBU 45 GR (1 KRT=1 BOX)",
+        "quantity": 1.0,
+        "unit": "LSN",
+        "unit_price": 61700.0,
+        "discount": 0.0,
+        "subtotal": 61700.0
+      },
+      {
+        "item_id_excel": "ITM-0507",
+        "item_name": "SEDAP KECAP SPESIAL 77 G NETTO",
+        "quantity": 1.0,
+        "unit": "PCS6",
+        "unit_price": 7400.0,
+        "discount": 0.0,
+        "subtotal": 7400.0
+      },
+      {
+        "item_id_excel": "ITM-0508",
+        "item_name": "SEDAP KECAP RF 77 G (NETTO)",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 1400.0,
+        "discount": 0.0,
+        "subtotal": 7000.0
+      },
+      {
+        "item_id_excel": "ITM-0509",
+        "item_name": "INDOFOOD RACIK SAYUR ASEM (1 LBR=10 PC)",
+        "quantity": 1.0,
+        "unit": "LBR",
+        "unit_price": 16600.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0510",
+        "item_name": "MAMA LIME 58 G REFIL",
+        "quantity": 1.0,
+        "unit": "BD6",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0511",
+        "item_name": "ULTRAFLU",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 78100.0,
+        "discount": 0.0,
+        "subtotal": 78100.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-047",
+    "invoice_number": "POS:2106-0027",
+    "supplier_name": "LOTTE Grosir",
+    "transaction_date": "2026-05-08 15:16",
+    "total_items": 26,
+    "total_amount": 552484.0,
+    "payment_method": "CASH",
+    "cashier": "FAUZAN NUGRAH",
+    "source_image": "Image (106/107).jpg",
+    "items": [
+      {
+        "item_id_excel": "ITM-0512",
+        "item_name": "TEH BOTOL ORIG FLAVOR 24X170ML",
+        "quantity": 1.0,
+        "unit": "CTN",
+        "unit_price": 18500.0,
+        "discount": 0.0,
+        "subtotal": 18500.0
+      },
+      {
+        "item_id_excel": "ITM-0513",
+        "item_name": "PANTHER MIXFRUIT 24X170ML",
+        "quantity": 1.0,
+        "unit": "CTN",
+        "unit_price": 21700.0,
+        "discount": 0.0,
+        "subtotal": 21700.0
+      },
+      {
+        "item_id_excel": "ITM-0514",
+        "item_name": "TEH PUCUK HARUM 350 ML",
+        "quantity": 24.0,
+        "unit": "BTL",
+        "unit_price": 3400.0,
+        "discount": 21216.0,
+        "subtotal": 60384.0
+      },
+      {
+        "item_id_excel": "ITM-0515",
+        "item_name": "MILO COKLAT PREMIUM 220 ML",
+        "quantity": 12.0,
+        "unit": "BTL",
+        "unit_price": 3300.0,
+        "discount": 4500.0,
+        "subtotal": 35100.0
+      },
+      {
+        "item_id_excel": "ITM-0516",
+        "item_name": "S... SESAME OIL BTL 600 ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 79800.0,
+        "discount": 0.0,
+        "subtotal": 79800.0
+      },
+      {
+        "item_id_excel": "ITM-0517",
+        "item_name": "DANDANG TEH GULA CELUP 1CX18",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 9500.0,
+        "discount": 0.0,
+        "subtotal": 9500.0
+      },
+      {
+        "item_id_excel": "ITM-0518",
+        "item_name": "NU MATCHA LATTEA 225ML",
+        "quantity": 3.0,
+        "unit": "BTL",
+        "unit_price": 5600.0,
+        "discount": 0.0,
+        "subtotal": 16800.0
+      },
+      {
+        "item_id_excel": "ITM-0519",
+        "item_name": "OCHAKAT KAT RTD CAN 240ML",
+        "quantity": 3.0,
+        "unit": "CAN",
+        "unit_price": 10500.0,
+        "discount": 0.0,
+        "subtotal": 31500.0
+      },
+      {
+        "item_id_excel": "ITM-0520",
+        "item_name": "AIR FRESH BOTTLE-GRD AVENT 104L",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 33300.0,
+        "discount": 0.0,
+        "subtotal": 33300.0
+      },
+      {
+        "item_id_excel": "ITM-0521",
+        "item_name": "AJINOMOTO MSG 250G EA",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13800.0,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      },
+      {
+        "item_id_excel": "ITM-0522",
+        "item_name": "SAORI SAUS TERIYAKI 133ML EA",
+        "quantity": 2.0,
+        "unit": "BTL",
+        "unit_price": 11500.0,
+        "discount": 0.0,
+        "subtotal": 23000.0
+      },
+      {
+        "item_id_excel": "ITM-0523",
+        "item_name": "SAORI SAUS LADA HITAM 133ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 11500.0,
+        "discount": 0.0,
+        "subtotal": 11500.0
+      },
+      {
+        "item_id_excel": "ITM-0524",
+        "item_name": "INDOFOOD SAUS TOMAT 135ML EA",
+        "quantity": 3.0,
+        "unit": "BTL",
+        "unit_price": 6200.0,
+        "discount": 0.0,
+        "subtotal": 18600.0
+      },
+      {
+        "item_id_excel": "ITM-0525",
+        "item_name": "SAORI SAUS TIRAM 135/133ML E",
+        "quantity": 6.0,
+        "unit": "BTL",
+        "unit_price": 11500.0,
+        "discount": 0.0,
+        "subtotal": 69000.0
+      },
+      {
+        "item_id_excel": "ITM-0526",
+        "item_name": "SOKLIN LIQ ANIBAC 24X20ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0527",
+        "item_name": "SOKLIN VIOLET KOREAN 24X22ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0528",
+        "item_name": "CLEAR MENS PCOOL SPORT 12X10M",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 10500.0,
+        "discount": 0.0,
+        "subtotal": 21000.0
+      },
+      {
+        "item_id_excel": "ITM-0529",
+        "item_name": "SK LIQ WHITE&BRIGHT 24X20ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9600.0,
+        "discount": 0.0,
+        "subtotal": 9600.0
+      },
+      {
+        "item_id_excel": "ITM-0530",
+        "item_name": "DOVE SHAMPOO ANTI DANDRUFF 12X9/8ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9800.0,
+        "discount": 0.0,
+        "subtotal": 9800.0
+      },
+      {
+        "item_id_excel": "ITM-0531",
+        "item_name": "DOVE SHAMPOO DAILY SHINE 12X10ml",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9800.0,
+        "discount": 0.0,
+        "subtotal": 9800.0
+      },
+      {
+        "item_id_excel": "ITM-0532",
+        "item_name": "FRESTEA APPLE PET 350 ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 5500.0,
+        "discount": 0.0,
+        "subtotal": 5500.0
+      },
+      {
+        "item_id_excel": "ITM-0533",
+        "item_name": "SO KLIN SFT STRW ROSES 41/43g",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0534",
+        "item_name": "SO KLIN SFT PINK ROSES 45/43g",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 4900.0,
+        "discount": 0.0,
+        "subtotal": 4900.0
+      },
+      {
+        "item_id_excel": "ITM-0535",
+        "item_name": "RINSO MOLTO ULTRASH 42/403R",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5000.0,
+        "discount": 0.0,
+        "subtotal": 5000.0
+      },
+      {
+        "item_id_excel": "ITM-0536",
+        "item_name": "RINSO MOLTO PURPLE 42/403R",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5100.0,
+        "discount": 0.0,
+        "subtotal": 5100.0
+      },
+      {
+        "item_id_excel": "ITM-0537",
+        "item_name": "RINSO MOLTO SOFT PWD 210G",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 4600.0,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-048",
+    "invoice_number": "T2606010157",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-06-01",
+    "total_items": 24,
+    "total_amount": 794700.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "additional.xlsx",
+    "items": [
+      {
+        "item_id_excel": "ITM-0538",
+        "item_name": "THE POCI KUNING KECIL",
+        "quantity": 30.0,
+        "unit": "PCS",
+        "unit_price": 3120.0,
+        "discount": 0.0,
+        "subtotal": 93600.0
+      },
+      {
+        "item_id_excel": "ITM-0539",
+        "item_name": "SNACK NABATI SIP BOX",
+        "quantity": 10.0,
+        "unit": "BOX",
+        "unit_price": 840.0,
+        "discount": 0.0,
+        "subtotal": 8400.0
+      },
+      {
+        "item_id_excel": "ITM-0540",
+        "item_name": "SNACK DILAN CREAM BOX",
+        "quantity": 10.0,
+        "unit": "BOX",
+        "unit_price": 2060.0,
+        "discount": 0.0,
+        "subtotal": 20600.0
+      },
+      {
+        "item_id_excel": "ITM-0541",
+        "item_name": "SNACK RITZ CREAKER CHEESE BOX",
+        "quantity": 10.0,
+        "unit": "BOX",
+        "unit_price": 1980.0,
+        "discount": 0.0,
+        "subtotal": 19800.0
+      },
+      {
+        "item_id_excel": "ITM-0542",
+        "item_name": "SNACK GERY CHOCOLATOS BOX",
+        "quantity": 32.0,
+        "unit": "BOX",
+        "unit_price": 431.25,
+        "discount": 0.0,
+        "subtotal": 13800.0
+      },
+      {
+        "item_id_excel": "ITM-0543",
+        "item_name": "SNACK POCKY 12 GR",
+        "quantity": 12.0,
+        "unit": "PCS",
+        "unit_price": 1683.33,
+        "discount": 0.0,
+        "subtotal": 20200.0
+      },
+      {
+        "item_id_excel": "ITM-0544",
+        "item_name": "SABUN CAIR NUVO 60 GR",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 2133.33,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0545",
+        "item_name": "SABUN BATANG ZEN",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 3100.0,
+        "discount": 0.0,
+        "subtotal": 18600.0
+      },
+      {
+        "item_id_excel": "ITM-0546",
+        "item_name": "KECAP BANGO 77G REF",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 2483.33,
+        "discount": 0.0,
+        "subtotal": 14900.0
+      },
+      {
+        "item_id_excel": "ITM-0547",
+        "item_name": "KAPAL API MIX",
+        "quantity": 30.0,
+        "unit": "PCS",
+        "unit_price": 16400.0,
+        "discount": 0.0,
+        "subtotal": 492000.0
+      },
+      {
+        "item_id_excel": "ITM-0548",
+        "item_name": "BUMBU DESAKU MARINASI 15 GR",
+        "quantity": 24.0,
+        "unit": "PCS",
+        "unit_price": 2416.67,
+        "discount": 0.0,
+        "subtotal": 58000.0
+      },
+      {
+        "item_id_excel": "ITM-0549",
+        "item_name": "KECAP ABC 250 GR REF",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 7066.67,
+        "discount": 0.0,
+        "subtotal": 21200.0
+      },
+      {
+        "item_id_excel": "ITM-0550",
+        "item_name": "SABUN EKONOMI 500K",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 1840.0,
+        "discount": 0.0,
+        "subtotal": 9200.0
+      },
+      {
+        "item_id_excel": "ITM-0551",
+        "item_name": "BUMBU DESAKU KETUMBAR 15 GR",
+        "quantity": 30.0,
+        "unit": "PCS",
+        "unit_price": 983.33,
+        "discount": 0.0,
+        "subtotal": 29500.0
+      },
+      {
+        "item_id_excel": "ITM-0552",
+        "item_name": "BUMBU DESAKU BAWANG PUTIH BUBUK",
+        "quantity": 60.0,
+        "unit": "PCS",
+        "unit_price": 966.67,
+        "discount": 0.0,
+        "subtotal": 58000.0
+      },
+      {
+        "item_id_excel": "ITM-0553",
+        "item_name": "BUMBU RACIK AYAM INDOFOOD",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 1660.0,
+        "discount": 0.0,
+        "subtotal": 16600.0
+      },
+      {
+        "item_id_excel": "ITM-0554",
+        "item_name": "ENERGEN COKLAT",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 20000.0
+      },
+      {
+        "item_id_excel": "ITM-0555",
+        "item_name": "ENERGEN VANILA",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 20000.0
+      },
+      {
+        "item_id_excel": "ITM-0556",
+        "item_name": "ENERGEN KACANG HIJAU",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 2000.0,
+        "discount": 0.0,
+        "subtotal": 20000.0
+      },
+      {
+        "item_id_excel": "ITM-0557",
+        "item_name": "ROKOK SAMPOERNA MILD MERAH",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 70800.0
+      },
+      {
+        "item_id_excel": "ITM-0558",
+        "item_name": "ROKOK JARUM COKLAT 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 49500.0
+      },
+      {
+        "item_id_excel": "ITM-0559",
+        "item_name": "ROKOK JARUM SUPER 12",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 23000.0,
+        "discount": 0.0,
+        "subtotal": 46000.0
+      },
+      {
+        "item_id_excel": "ITM-0560",
+        "item_name": "ROKOK SIGNATURE COK FILTER",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 36000.0,
+        "discount": 0.0,
+        "subtotal": 72000.0
+      },
+      {
+        "item_id_excel": "ITM-0561",
+        "item_name": "ROKOK GARAM FILTER",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 26000.0,
+        "discount": 0.0,
+        "subtotal": 52000.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-049",
+    "invoice_number": "T26060100118",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-06-10",
+    "total_items": 24,
+    "total_amount": 814800.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "additional.xlsx",
+    "items": [
+      {
+        "item_id_excel": "ITM-0562",
+        "item_name": "ROKOK JARUM SUPER 12",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 22880.0,
+        "discount": 0.0,
+        "subtotal": 228800.0
+      },
+      {
+        "item_id_excel": "ITM-0563",
+        "item_name": "ROKOK MAGNUM FILTER 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 26600.0,
+        "discount": 0.0,
+        "subtotal": 79800.0
+      },
+      {
+        "item_id_excel": "ITM-0564",
+        "item_name": "ROKOK JARUM COKLAT 12",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 16500.0,
+        "discount": 0.0,
+        "subtotal": 49500.0
+      },
+      {
+        "item_id_excel": "ITM-0565",
+        "item_name": "FRESH CARE SMASH",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 10800.0,
+        "discount": 0.0,
+        "subtotal": 32400.0
+      },
+      {
+        "item_id_excel": "ITM-0566",
+        "item_name": "BALSEM LANG 10 GR",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 4700.0,
+        "discount": 0.0,
+        "subtotal": 14100.0
+      },
+      {
+        "item_id_excel": "ITM-0567",
+        "item_name": "BALSEM GELIGA 10 GR",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 4900.0,
+        "discount": 0.0,
+        "subtotal": 14700.0
+      },
+      {
+        "item_id_excel": "ITM-0568",
+        "item_name": "MKP LANG 15 ML",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 6000.0,
+        "discount": 0.0,
+        "subtotal": 18000.0
+      },
+      {
+        "item_id_excel": "ITM-0569",
+        "item_name": "VIXAL 160 ML",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 4300.0,
+        "discount": 0.0,
+        "subtotal": 12900.0
+      },
+      {
+        "item_id_excel": "ITM-0570",
+        "item_name": "TISU MITU BABY",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 10600.0,
+        "discount": 0.0,
+        "subtotal": 21200.0
+      },
+      {
+        "item_id_excel": "ITM-0571",
+        "item_name": "ROKOK SAMPOERNA MILD MERAH 16",
+        "quantity": 2.0,
+        "unit": "PCS",
+        "unit_price": 35400.0,
+        "discount": 0.0,
+        "subtotal": 70800.0
+      },
+      {
+        "item_id_excel": "ITM-0572",
+        "item_name": "DETERGENT DAIA 23GR",
+        "quantity": 5.0,
+        "unit": "PCS",
+        "unit_price": 2560.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0573",
+        "item_name": "BUMBU INDOFOOD 45 GR",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 5200.0,
+        "discount": 0.0,
+        "subtotal": 31200.0
+      },
+      {
+        "item_id_excel": "ITM-0574",
+        "item_name": "PEMPERS SWEETY FIT PANTS L",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 1483.33,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0575",
+        "item_name": "PEMPERS SWEETY FIT  PANTS S",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 1533.33,
+        "discount": 0.0,
+        "subtotal": 9200.0
+      },
+      {
+        "item_id_excel": "ITM-0576",
+        "item_name": "PEMPERS SWEETY FIT PANTS M",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 1483.33,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0577",
+        "item_name": "SUSU KENTAL MANIS INDOMILK PUTIH",
+        "quantity": 12.0,
+        "unit": "PCS",
+        "unit_price": 1233.33,
+        "discount": 0.0,
+        "subtotal": 14800.0
+      },
+      {
+        "item_id_excel": "ITM-0578",
+        "item_name": "CHOCOLATOS DRINK DARK 28GR",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 2130.0,
+        "discount": 0.0,
+        "subtotal": 21300.0
+      },
+      {
+        "item_id_excel": "ITM-0579",
+        "item_name": "KOPI TOP GULA AREN",
+        "quantity": 45.0,
+        "unit": "PCS",
+        "unit_price": 1122.22,
+        "discount": 0.0,
+        "subtotal": 50500.0
+      },
+      {
+        "item_id_excel": "ITM-0580",
+        "item_name": "KOPI KAPAL API MIX",
+        "quantity": 30.0,
+        "unit": "PCS",
+        "unit_price": 1640.0,
+        "discount": 0.0,
+        "subtotal": 49200.0
+      },
+      {
+        "item_id_excel": "ITM-0581",
+        "item_name": "GIV SABUN CAIR",
+        "quantity": 3.0,
+        "unit": "PCS",
+        "unit_price": 2233.33,
+        "discount": 0.0,
+        "subtotal": 6700.0
+      },
+      {
+        "item_id_excel": "ITM-0582",
+        "item_name": "ABC KECAP 62GR REFIL",
+        "quantity": 6.0,
+        "unit": "PCS",
+        "unit_price": 1700.0,
+        "discount": 0.0,
+        "subtotal": 10200.0
+      },
+      {
+        "item_id_excel": "ITM-0583",
+        "item_name": "AMH JAHE MERAH SUSU 21GR",
+        "quantity": 10.0,
+        "unit": "PCS",
+        "unit_price": 970.0,
+        "discount": 0.0,
+        "subtotal": 9700.0
+      },
+      {
+        "item_id_excel": "ITM-0584",
+        "item_name": "SOFTEX DAUN SIRIH WING 23CM",
+        "quantity": 20.0,
+        "unit": "PCS",
+        "unit_price": 520.0,
+        "discount": 0.0,
+        "subtotal": 10400.0
+      },
+      {
+        "item_id_excel": "ITM-0585",
+        "item_name": "ROKOK DJARUM 76 APEL 12",
+        "quantity": 20.0,
+        "unit": "PCS",
+        "unit_price": 1440.0,
+        "discount": 0.0,
+        "subtotal": 28800.0
+      }
+    ]
+  },
+  {
+    "invoice_code": "INV-050",
+    "invoice_number": "T2607140216",
+    "supplier_name": "CV. Mitra Buana",
+    "transaction_date": "2026-07-14",
+    "total_items": 30,
+    "total_amount": 846200.0,
+    "payment_method": "CASH",
+    "cashier": null,
+    "source_image": "additional.xlsx",
+    "items": [
+      {
+        "item_id_excel": "ITM-0586",
+        "item_name": "KAPAL API MIX",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 194900.0,
+        "discount": 0.0,
+        "subtotal": 194900.0
+      },
+      {
+        "item_id_excel": "ITM-0587",
+        "item_name": "ROKOK ZZY KRETEK",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 8900.0,
+        "discount": 0.0,
+        "subtotal": 8900.0
+      },
+      {
+        "item_id_excel": "ITM-0588",
+        "item_name": "ROKOK JANAKA SMOOTEA 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 9900.0,
+        "discount": 0.0,
+        "subtotal": 9900.0
+      },
+      {
+        "item_id_excel": "ITM-0589",
+        "item_name": "ROKOK WIN KRETEK BERRY 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 10900.0,
+        "discount": 0.0,
+        "subtotal": 10900.0
+      },
+      {
+        "item_id_excel": "ITM-0590",
+        "item_name": "ROKOK DJARUM 76 APEL 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 14600.0,
+        "discount": 0.0,
+        "subtotal": 14600.0
+      },
+      {
+        "item_id_excel": "ITM-0591",
+        "item_name": "ROKOK MAGNUM FILTER 12",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 26600.0,
+        "discount": 0.0,
+        "subtotal": 26600.0
+      },
+      {
+        "item_id_excel": "ITM-0592",
+        "item_name": "HBL EMERON LOVELY BODY SERUM 100ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 12800.0,
+        "discount": 0.0,
+        "subtotal": 12800.0
+      },
+      {
+        "item_id_excel": "ITM-0593",
+        "item_name": "EMERON LOVELY BODY SERUM 100ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 21800.0,
+        "discount": 0.0,
+        "subtotal": 21800.0
+      },
+      {
+        "item_id_excel": "ITM-0594",
+        "item_name": "SNACK ROMA BETTER BOX 27GR",
+        "quantity": 1.0,
+        "unit": "BOX",
+        "unit_price": 16400.0,
+        "discount": 0.0,
+        "subtotal": 16400.0
+      },
+      {
+        "item_id_excel": "ITM-0595",
+        "item_name": "NICE TISSUE 360 S",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 17900.0,
+        "discount": 0.0,
+        "subtotal": 17900.0
+      },
+      {
+        "item_id_excel": "ITM-0596",
+        "item_name": "SNACK MIE ENAK 16GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 25100.0,
+        "discount": 0.0,
+        "subtotal": 25100.0
+      },
+      {
+        "item_id_excel": "ITM-0597",
+        "item_name": "CASABLANCA MIST CLN 100ML",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13000.0,
+        "discount": 0.0,
+        "subtotal": 13000.0
+      },
+      {
+        "item_id_excel": "ITM-0598",
+        "item_name": "SNACK SIMBA CHOCO CHIPS 6GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 13400.0,
+        "discount": 0.0,
+        "subtotal": 13400.0
+      },
+      {
+        "item_id_excel": "ITM-0599",
+        "item_name": "SNACK AJISUKA MAKARONI",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 12400.0,
+        "discount": 0.0,
+        "subtotal": 12400.0
+      },
+      {
+        "item_id_excel": "ITM-0600",
+        "item_name": "CIRENG CIANJUR 8GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 12400.0,
+        "discount": 0.0,
+        "subtotal": 12400.0
+      },
+      {
+        "item_id_excel": "ITM-0601",
+        "item_name": "SARIMIE GORENG ISI 2",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 4000.0
+      },
+      {
+        "item_id_excel": "ITM-0602",
+        "item_name": "MIE SEDAP BAWANG",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 27100.0,
+        "discount": 0.0,
+        "subtotal": 27100.0
+      },
+      {
+        "item_id_excel": "ITM-0603",
+        "item_name": "SNACK MD SERENA GOLD 60GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 4000.0,
+        "discount": 0.0,
+        "subtotal": 4000.0
+      },
+      {
+        "item_id_excel": "ITM-0604",
+        "item_name": "SNACK LAGINA STIK JAGUNG",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 12400.0,
+        "discount": 0.0,
+        "subtotal": 12400.0
+      },
+      {
+        "item_id_excel": "ITM-0605",
+        "item_name": "KRESEK APEL 15 HITAM",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 17400.0,
+        "discount": 0.0,
+        "subtotal": 17400.0
+      },
+      {
+        "item_id_excel": "ITM-0606",
+        "item_name": "SUSU KENTAL MANIS BENDERA COKLAT",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7900.0,
+        "discount": 0.0,
+        "subtotal": 7900.0
+      },
+      {
+        "item_id_excel": "ITM-0607",
+        "item_name": "SUSU KENTAL MANIS BENDERA PUTIH",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 7900.0,
+        "discount": 0.0,
+        "subtotal": 7900.0
+      },
+      {
+        "item_id_excel": "ITM-0608",
+        "item_name": "KOPI LUWAK TARIK MALAKA",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 15800.0,
+        "discount": 0.0,
+        "subtotal": 15800.0
+      },
+      {
+        "item_id_excel": "ITM-0609",
+        "item_name": "MILO 22GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 55800.0,
+        "discount": 0.0,
+        "subtotal": 55800.0
+      },
+      {
+        "item_id_excel": "ITM-0610",
+        "item_name": "CINCAU CAP PANDA KALENG",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5400.0,
+        "discount": 0.0,
+        "subtotal": 5400.0
+      },
+      {
+        "item_id_excel": "ITM-0611",
+        "item_name": "DETERGENT KLIN SOFTERGENT 41GR",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 14700.0,
+        "discount": 0.0,
+        "subtotal": 14700.0
+      },
+      {
+        "item_id_excel": "ITM-0612",
+        "item_name": "MAMA LIME 58GR REFIL",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0613",
+        "item_name": "MAMA LEMON 58GR REFIL",
+        "quantity": 1.0,
+        "unit": "PCS",
+        "unit_price": 5300.0,
+        "discount": 0.0,
+        "subtotal": 5300.0
+      },
+      {
+        "item_id_excel": "ITM-0614",
+        "item_name": "AQUVIVA BOTOL 600ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 22700.0,
+        "discount": 0.0,
+        "subtotal": 22700.0
+      },
+      {
+        "item_id_excel": "ITM-0615",
+        "item_name": "AQUVIVA BOTOL 700ML",
+        "quantity": 1.0,
+        "unit": "BTL",
+        "unit_price": 21000.0,
+        "discount": 0.0,
+        "subtotal": 21000.0
+      }
+    ]
+  }
+]

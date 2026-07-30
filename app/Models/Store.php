@@ -55,4 +55,12 @@ class Store extends Model
     {
         return $this->hasMany(StockHistory::class);
     }
+
+    /**
+     * @return HasMany<BuyingTransaction, $this>
+     */
+    public function buyingTransactions(): HasMany
+    {
+        return $this->hasMany(BuyingTransaction::class);
+    }
 }

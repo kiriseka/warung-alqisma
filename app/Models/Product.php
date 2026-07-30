@@ -5,6 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Product extends Model
@@ -49,5 +50,23 @@ class Product extends Model
     public function stockHistories(): HasMany
     {
         return $this->hasMany(StockHistory::class);
+    }
+
+    /**
+     * @return HasMany<BuyingTransactionItem, $this>
+     */
+    public function buyingTransactionItems(): HasMany
+    {
+        return $this->hasMany(BuyingTransactionItem::class);
+    }
+
+    /**
+     * @return BelongsToMany<BuyingTransaction, $this>
+     */
+    public function buyingTransactions(): BelongsToMany
+    {
+        return $this->belongsToMany(BuyingTransaction::class, 'buying_transaction_items')
+            ->withPivot(['item_name', 'quantity', 'unit', 'unit_price', 'discount', 'subtotal'])
+            ->withTimestamps();
     }
 }

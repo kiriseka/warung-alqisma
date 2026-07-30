@@ -21,86 +21,100 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // Create 3 branch stores
-        $store1 = Store::create([
-            'name' => 'Al-Qisma 1',
-            'address' => 'Jl. Merdeka No. 10, Jakarta',
-        ]);
+        // Create or get 3 branch stores
+        $store1 = Store::firstOrCreate(
+            ['name' => 'Al-Qisma 1'],
+            ['address' => 'Jl. Merdeka No. 10, Jakarta']
+        );
 
-        $store2 = Store::create([
-            'name' => 'Al-Qisma 2',
-            'address' => 'Jl. Sudirman No. 45, Bandung',
-        ]);
+        $store2 = Store::firstOrCreate(
+            ['name' => 'Al-Qisma 2'],
+            ['address' => 'Jl. Sudirman No. 45, Bandung']
+        );
 
-        $store3 = Store::create([
-            'name' => 'Al-Qisma 3',
-            'address' => 'Jl. Diponegoro No. 88, Surabaya',
-        ]);
+        $store3 = Store::firstOrCreate(
+            ['name' => 'Al-Qisma 3'],
+            ['address' => 'Jl. Diponegoro No. 88, Surabaya']
+        );
 
         $stores = [$store1, $store2, $store3];
 
         // Seed default users
-        User::create([
-            'name' => 'Super Admin',
-            'username' => 'superadmin',
-            'email' => 'superadmin@alqisma.com',
-            'password' => Hash::make('password'),
-            'role' => 'super_admin',
-            'store_id' => null,
-        ]);
+        User::firstOrCreate(
+            ['username' => 'superadmin'],
+            [
+                'name' => 'Super Admin',
+                'email' => 'superadmin@alqisma.com',
+                'password' => Hash::make('password'),
+                'role' => 'super_admin',
+                'store_id' => null,
+            ]
+        );
 
-        User::create([
-            'name' => 'Supervisor Store',
-            'username' => 'supervisor',
-            'email' => 'supervisor@alqisma.com',
-            'password' => Hash::make('password'),
-            'role' => 'supervisor',
-            'store_id' => null,
-        ]);
+        User::firstOrCreate(
+            ['username' => 'supervisor'],
+            [
+                'name' => 'Supervisor Store',
+                'email' => 'supervisor@alqisma.com',
+                'password' => Hash::make('password'),
+                'role' => 'supervisor',
+                'store_id' => null,
+            ]
+        );
 
-        User::create([
-            'name' => 'Kasir Al-Qisma 1',
-            'username' => 'kasir1',
-            'email' => 'kasir1@alqisma.com',
-            'password' => Hash::make('password'),
-            'role' => 'kasir',
-            'store_id' => $store1->id,
-        ]);
+        User::firstOrCreate(
+            ['username' => 'kasir1'],
+            [
+                'name' => 'Kasir Al-Qisma 1',
+                'email' => 'kasir1@alqisma.com',
+                'password' => Hash::make('password'),
+                'role' => 'kasir',
+                'store_id' => $store1->id,
+            ]
+        );
 
-        User::create([
-            'name' => 'Kasir Al-Qisma 2',
-            'username' => 'kasir2',
-            'email' => 'kasir2@alqisma.com',
-            'password' => Hash::make('password'),
-            'role' => 'kasir',
-            'store_id' => $store2->id,
-        ]);
+        User::firstOrCreate(
+            ['username' => 'kasir2'],
+            [
+                'name' => 'Kasir Al-Qisma 2',
+                'email' => 'kasir2@alqisma.com',
+                'password' => Hash::make('password'),
+                'role' => 'kasir',
+                'store_id' => $store2->id,
+            ]
+        );
 
-        User::create([
-            'name' => 'Kasir Al-Qisma 3',
-            'username' => 'kasir3',
-            'email' => 'kasir3@alqisma.com',
-            'password' => Hash::make('password'),
-            'role' => 'kasir',
-            'store_id' => $store3->id,
-        ]);
+        User::firstOrCreate(
+            ['username' => 'kasir3'],
+            [
+                'name' => 'Kasir Al-Qisma 3',
+                'email' => 'kasir3@alqisma.com',
+                'password' => Hash::make('password'),
+                'role' => 'kasir',
+                'store_id' => $store3->id,
+            ]
+        );
 
         // Seed Suppliers for each store
         $suppliersPerStore = [];
         foreach ($stores as $index => $store) {
-            $suppliersPerStore[$store->id] = Supplier::create([
-                'store_id' => $store->id,
-                'name' => 'PT Supplier Utama '.($index + 1),
-                'phone' => '08123456789'.$index,
-            ]);
+            $suppliersPerStore[$store->id] = Supplier::firstOrCreate(
+                [
+                    'store_id' => $store->id,
+                    'name' => 'PT Supplier Utama ' . ($index + 1),
+                ],
+                [
+                    'phone' => '08123456789' . $index,
+                ]
+            );
         }
 
         // Seed Categories
         $categories = [
-            Category::create(['name' => 'Sembako & Minyak']),
-            Category::create(['name' => 'Minuman Kemasan']),
-            Category::create(['name' => 'Makanan Ringan']),
-            Category::create(['name' => 'Bumbu Dapur']),
+            Category::firstOrCreate(['name' => 'Sembako & Minyak']),
+            Category::firstOrCreate(['name' => 'Minuman Kemasan']),
+            Category::firstOrCreate(['name' => 'Makanan Ringan']),
+            Category::firstOrCreate(['name' => 'Bumbu Dapur']),
         ];
 
         // Seed Master Products
@@ -117,7 +131,14 @@ class DatabaseSeeder extends Seeder
 
         $products = [];
         foreach ($masterProductsData as $data) {
-            $products[] = Product::create($data);
+            $products[] = Product::firstOrCreate(
+                ['sku' => $data['sku']],
+                [
+                    'name' => $data['name'],
+                    'unit' => $data['unit'],
+                    'category_id' => $data['category_id'],
+                ]
+            );
         }
 
         // Map Master Products to each store (store_products) with local price and stock
@@ -126,16 +147,22 @@ class DatabaseSeeder extends Seeder
                 $basePurchase = ($index + 1) * 3000 + 5000;
                 $baseSelling = $basePurchase + 2000;
 
-                StoreProduct::create([
-                    'store_id' => $store->id,
-                    'product_id' => $product->id,
-                    'supplier_id' => $suppliersPerStore[$store->id]->id,
-                    'purchase_price' => $basePurchase,
-                    'selling_price' => $baseSelling,
-                    'stock' => 50 + ($index * 5),
-                    'min_stock' => 10,
-                ]);
+                StoreProduct::firstOrCreate(
+                    [
+                        'store_id' => $store->id,
+                        'product_id' => $product->id,
+                    ],
+                    [
+                        'supplier_id' => $suppliersPerStore[$store->id]->id,
+                        'purchase_price' => $basePurchase,
+                        'selling_price' => $baseSelling,
+                        'stock' => 50 + ($index * 5),
+                        'min_stock' => 10,
+                    ]
+                );
             }
         }
+
+        $this->call(BuyingTransactionSeeder::class);
     }
 }

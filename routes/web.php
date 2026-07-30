@@ -32,6 +32,9 @@ Route::middleware('auth')->group(function () {
     // Module 3: Branch Inventory
     Route::get('/inventory/store-products', \App\Livewire\Inventory\StoreProducts::class)->name('inventory.store-products');
 
+    // Module 6: Buying / Kulakan Transactions
+    Route::get('/buying', \App\Livewire\Buying\Index::class)->name('buying.index');
+
     // Module 5: Reports (Super Admin & Supervisor)
     Route::middleware(RoleMiddleware::class.':super_admin,supervisor')->group(function () {
         Route::get('/reports', \App\Livewire\Reports\Index::class)->name('reports');

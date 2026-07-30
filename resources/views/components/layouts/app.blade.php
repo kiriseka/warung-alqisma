@@ -59,6 +59,15 @@
                     <span>Stok Cabang</span>
                 </a>
 
+                <!-- Buying Module -->
+                <a href="{{ route('buying.index') }}" wire:navigate
+                   class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-150 {{ request()->routeIs('buying.*') ? 'bg-brand-purple text-white shadow-md shadow-brand-purple/30' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900' }}">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span>Tambah Pembelian</span>
+                </a>
+
                 @if(auth()->user()->isSuperAdmin() || auth()->user()->isSupervisor())
                     <!-- Reports Module -->
                     <a href="{{ route('reports') }}" wire:navigate
@@ -195,6 +204,15 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                 </svg>
                 <span>Stok</span>
+            </a>
+
+            <!-- Buying Nav (Mobile Quick Create) -->
+            <a href="{{ route('buying.index') }}" wire:navigate
+               class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-xs font-bold transition {{ request()->routeIs('buying.*') ? 'text-brand-purple-dark' : 'text-slate-600' }}">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>+ Beli</span>
             </a>
 
             @if(auth()->user()->isSuperAdmin() || auth()->user()->isSupervisor())

@@ -36,4 +36,12 @@ class Supplier extends Model
     {
         return $this->hasMany(StoreProduct::class);
     }
+
+    /**
+     * @return HasMany<BuyingTransaction, $this>
+     */
+    public function buyingTransactions(): HasMany
+    {
+        return $this->hasMany(BuyingTransaction::class);
+    }
 }
