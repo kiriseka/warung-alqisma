@@ -68,6 +68,15 @@
                     <span>Tambah Pembelian</span>
                 </a>
 
+                <!-- Stock Transfer Module -->
+                <a href="{{ route('transfers.index') }}" wire:navigate
+                   class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-150 {{ request()->routeIs('transfers.*') ? 'bg-brand-purple text-white shadow-md shadow-brand-purple/30' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900' }}">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                    </svg>
+                    <span>Transfer Stok</span>
+                </a>
+
                 @if(auth()->user()->isSuperAdmin() || auth()->user()->isSupervisor())
                     <!-- Reports Module -->
                     <a href="{{ route('reports') }}" wire:navigate
@@ -213,6 +222,15 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
                 <span>+ Beli</span>
+            </a>
+
+            <!-- Transfer Nav (Mobile) -->
+            <a href="{{ route('transfers.index') }}" wire:navigate
+               class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-xs font-semibold transition {{ request()->routeIs('transfers.*') ? 'text-brand-purple-dark' : 'text-slate-600' }}">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                </svg>
+                <span>Transfer</span>
             </a>
 
             @if(auth()->user()->isSuperAdmin() || auth()->user()->isSupervisor())

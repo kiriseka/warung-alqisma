@@ -35,6 +35,13 @@ Route::middleware('auth')->group(function () {
     // Module 6: Buying / Kulakan Transactions
     Route::get('/buying', \App\Livewire\Buying\Index::class)->name('buying.index');
 
+    // Inter-Store Stock Transfers
+    Route::prefix('transfers')->name('transfers.')->group(function () {
+        Route::get('/', \App\Livewire\Transfers\Index::class)->name('index');
+        Route::get('/create', \App\Livewire\Transfers\Create::class)->name('create');
+        Route::get('/{transfer}', \App\Livewire\Transfers\Show::class)->name('show');
+    });
+
     // Module 5: Reports (Super Admin & Supervisor)
     Route::middleware(RoleMiddleware::class.':super_admin,supervisor')->group(function () {
         Route::get('/reports', \App\Livewire\Reports\Index::class)->name('reports');

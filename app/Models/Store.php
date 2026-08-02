@@ -63,4 +63,20 @@ class Store extends Model
     {
         return $this->hasMany(BuyingTransaction::class);
     }
+
+    /**
+     * @return HasMany<StockTransfer, $this>
+     */
+    public function transfersSent(): HasMany
+    {
+        return $this->hasMany(StockTransfer::class, 'source_store_id');
+    }
+
+    /**
+     * @return HasMany<StockTransfer, $this>
+     */
+    public function transfersReceived(): HasMany
+    {
+        return $this->hasMany(StockTransfer::class, 'destination_store_id');
+    }
 }
