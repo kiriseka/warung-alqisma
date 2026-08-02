@@ -61,6 +61,10 @@ new #[Layout('components.layouts.app')] #[Title('Stok Cabang - Al-Qisma')] class
 
     public function openRestockModal(int $storeProductId): void
     {
+        if (! Auth::user()?->isSuperAdmin()) {
+            abort(403);
+        }
+
         $this->restockStoreProductId = $storeProductId;
         $this->restockQuantity = 10;
         $this->restockNote = 'Restock Pasokan Supplier';
@@ -99,6 +103,10 @@ new #[Layout('components.layouts.app')] #[Title('Stok Cabang - Al-Qisma')] class
 
     public function processRestock(): void
     {
+        if (! Auth::user()?->isSuperAdmin()) {
+            abort(403);
+        }
+
         $this->validate([
             'restockQuantity' => 'required|integer|min:1',
         ]);
@@ -231,6 +239,7 @@ new #[Layout('components.layouts.app')] #[Title('Stok Cabang - Al-Qisma')] class
                     </div>
                 </div>
 
+                @if(auth()->user()?->isSuperAdmin())
                 <button wire:click="openRestockModal({{ $sp->id }})"
                         class="w-full py-2 px-3 rounded-xl bg-brand-green-dark text-slate-900 font-bold text-xs shadow-sm hover:bg-brand-green transition flex items-center justify-center gap-1">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -238,6 +247,7 @@ new #[Layout('components.layouts.app')] #[Title('Stok Cabang - Al-Qisma')] class
                     </svg>
                     <span>+ Tambah Stok</span>
                 </button>
+                @endif
             </div>
         @empty
             <div class="py-8 text-center text-slate-500 bg-white rounded-2xl border border-slate-200">
@@ -281,10 +291,14 @@ new #[Layout('components.layouts.app')] #[Title('Stok Cabang - Al-Qisma')] class
                             </span>
                         </td>
                         <td class="px-4 py-3 text-center">
+                            @if(auth()->user()?->isSuperAdmin())
                             <button wire:click="openRestockModal({{ $sp->id }})"
                                     class="py-1.5 px-3 rounded-lg bg-brand-green-dark hover:bg-brand-green text-slate-900 font-bold text-xs transition">
                                 Restock
                             </button>
+                            @else
+                            <span class="text-xs text-slate-400 font-medium">-</span>
+                            @endif
                         </td>
                     </tr>
                 @empty

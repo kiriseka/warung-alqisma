@@ -108,9 +108,10 @@ test('supervisor can switch stores on POS screen and process transaction', funct
     expect($sp2->fresh()->stock)->toBe(19);
 });
 
-test('restock feature increments store product stock and records stock history', function () {
+test('only superadmin can use restock feature on store products', function () {
     $store = Store::factory()->create(['name' => 'Al-Qisma 1']);
     $kasir = User::factory()->kasir($store)->create();
+    $superAdmin = User::factory()->superAdmin()->create();
     $category = Category::factory()->create();
     $product = Product::factory()->create(['category_id' => $category->id]);
     $storeProduct = StoreProduct::factory()->create([
@@ -119,9 +120,22 @@ test('restock feature increments store product stock and records stock history',
         'stock' => 10,
     ]);
 
+    // Kasir cannot restock and does not see button
     $this->actingAs($kasir);
-
     Livewire::test(StoreProducts::class)
+        ->assertDontSee('Tambah Stok')
+        ->set('restockStoreProductId', $storeProduct->id)
+        ->set('restockQuantity', 25)
+        ->set('restockNote', 'Restock Suplier A')
+        ->call('processRestock')
+        ->assertForbidden();
+
+    expect($storeProduct->fresh()->stock)->toBe(10);
+
+    // SuperAdmin can restock and sees button
+    $this->actingAs($superAdmin);
+    Livewire::test(StoreProducts::class)
+        ->assertSee('Tambah Stok')
         ->set('restockStoreProductId', $storeProduct->id)
         ->set('restockQuantity', 25)
         ->set('restockNote', 'Restock Suplier A')

@@ -63,6 +63,10 @@ class StoreProducts extends Component
 
     public function openRestockModal(int $storeProductId): void
     {
+        if (! Auth::user()?->isSuperAdmin()) {
+            abort(403);
+        }
+
         $this->restockStoreProductId = $storeProductId;
         $this->restockQuantity = 10;
         $this->restockNote = 'Tambah Stok Pasokan Supplier';
@@ -101,6 +105,10 @@ class StoreProducts extends Component
 
     public function processRestock(): void
     {
+        if (! Auth::user()?->isSuperAdmin()) {
+            abort(403);
+        }
+
         $this->validate([
             'restockQuantity' => 'required|integer|min:1',
         ]);

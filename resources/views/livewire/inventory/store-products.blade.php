@@ -73,13 +73,15 @@
                     </div>
                 </div>
 
-                <button wire:click="openRestockModal({{ $sp->id }})"
-                        class="w-full py-2 px-3 rounded-xl bg-brand-green-dark text-white font-extrabold text-xs shadow-sm hover:bg-brand-green transition flex items-center justify-center gap-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-                    </svg>
-                    <span>Tambah Stok</span>
-                </button>
+                @if(auth()->user()?->isSuperAdmin())
+                    <button wire:click="openRestockModal({{ $sp->id }})"
+                            class="w-full py-2 px-3 rounded-xl bg-brand-green-dark text-white font-extrabold text-xs shadow-sm hover:bg-brand-green transition flex items-center justify-center gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                        </svg>
+                        <span>Tambah Stok</span>
+                    </button>
+                @endif
             </div>
         @empty
             <div class="py-8 text-center text-slate-500 bg-white rounded-2xl border border-slate-200">
@@ -122,13 +124,17 @@
                             </span>
                         </td>
                         <td class="px-4 py-3 text-center">
-                            <button wire:click="openRestockModal({{ $sp->id }})"
-                                    class="py-1.5 px-3 rounded-lg bg-brand-green-dark hover:bg-brand-green text-white font-extrabold text-xs transition inline-flex items-center gap-1">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-                                </svg>
-                                <span>Tambah Stok</span>
-                            </button>
+                            @if(auth()->user()?->isSuperAdmin())
+                                <button wire:click="openRestockModal({{ $sp->id }})"
+                                        class="py-1.5 px-3 rounded-lg bg-brand-green-dark hover:bg-brand-green text-white font-extrabold text-xs transition inline-flex items-center gap-1">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                                    </svg>
+                                    <span>Tambah Stok</span>
+                                </button>
+                            @else
+                                <span class="text-xs text-slate-400 font-medium">-</span>
+                            @endif
                         </td>
                     </tr>
                 @empty
